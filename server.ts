@@ -850,6 +850,134 @@ app.put('/api/inventory/:productId', requireAuth, async (req, res) => {
   }
 });
 
+// Single-record Transaction & Promotion creation
+app.post('/api/transactions', requireAuth, async (req, res) => {
+  try {
+    const { customerId, productId, quantity, discountPct, channel, transactionDate } = req.body;
+    const cid = Number(customerId);
+    const pid = Number(productId);
+    const qty = Number(quantity ?? 1);
+    const disc = Number(discountPct ?? 0);
+
+    if (!Number.isFinite(cid) || !Number.isFinite(pid) || !Number.isFinite(qty) || qty <= 0 || !Number.isFinite(disc) || disc < 0 || disc > 90) {
+      res.status(400).json({ error: 'Valid customer, product, positive quantity, and discount (0-90%) are required.' });
+      return;
+    }
+
+    const custRows = await db.select().from(customers).where(eq(customers.id, cid));
+    const prodRows = await db.select().from(products).where(eq(products.id, pid));
+    const cust = custRows[0];
+    const prod = prodRows[0];
+
+    if (!cust || !prod) {
+      res.status(404).json({ error: 'Selected customer or product was not found.' });
+      return;
+    }
+
+    const unitPrice = prod.sellingPrice;
+    const gross = qty * unitPrice;
+    const lineTotal = Number((gross * (1 - disc / 100)).toFixed(2));
+    const discountApplied = Number((gross - lineTotal).toFixed(2));
+    const txDate = transactionDate ? new Date(String(transactionDate)) : new Date();
+    const externalId = `TXN-${Date.now().toString().slice(-5)}`;
+
+    const createdTx = await db
+      .insert(transactions)
+      .values({
+        externalId,
+        customerId: cid,
+        transactionDate: Number.isNaN(txDate.getTime()) ? new Date() : txDate,
+        totalAmount: lineTotal,
+        discountApplied,
+        promoCode: disc > 0 ? `PROMO${Math.round(disc)}` : null,
+        channel: String(channel ?? 'Online'),
+        isSynthetic: false,
+      })
+      .returning();
+
+    await db.insert(transactionItems).values({
+      transactionId: createdTx[0].id,
+      productId: pid,
+      quantity: qty,
+      unitPrice,
+      discountPct: disc,
+      lineTotal,
+    });
+
+    const newPurchases = cust.totalPurchases + 1;
+    const newSpending = Number((cust.totalSpending + lineTotal).toFixed(2));
+    await db
+      .update(customers)
+      .set({
+        totalPurchases: newPurchases,
+        totalSpending: newSpending,
+        avgOrderValue: Number((newSpending / newPurchases).toFixed(2)),
+        recencyDays: 0,
+        updatedAt: new Date(),
+      })
+      .where(eq(customers.id, cid));
+
+    await db
+      .update(products)
+      .set({
+        historicalSales: prod.historicalSales + qty,
+        updatedAt: new Date(),
+      })
+      .where(eq(products.id, pid));
+
+    res.status(201).json({ transaction: createdTx[0] });
+  } catch (error) {
+    console.error('Create transaction error:', error);
+    res.status(500).json({ error: 'Unable to record transaction.' });
+  }
+});
+
+app.post('/api/promotions', requireAuth, async (req, res) => {
+  try {
+    const {
+      name,
+      productId,
+      targetSegment,
+      discountPct,
+      startDate,
+      endDate,
+      historicalUpliftPct,
+      revenueGenerated,
+      profitGenerated,
+    } = req.body;
+
+    const disc = Number(discountPct);
+    if (!name || !targetSegment || !startDate || !endDate || !Number.isFinite(disc) || disc <= 0 || disc > 90) {
+      res.status(400).json({ error: 'Name, target segment, valid dates, and discount (1-90%) are required.' });
+      return;
+    }
+
+    const externalId = `PRM-${Date.now().toString().slice(-5)}`;
+    const created = await db
+      .insert(promotions)
+      .values({
+        externalId,
+        name: String(name).trim(),
+        productId: productId ? Number(productId) : null,
+        targetSegment: String(targetSegment),
+        discountPct: disc,
+        startDate: String(startDate),
+        endDate: String(endDate),
+        historicalUpliftPct: Number(historicalUpliftPct ?? 0),
+        revenueGenerated: Number(revenueGenerated ?? 0),
+        profitGenerated: Number(profitGenerated ?? 0),
+        status: 'Completed',
+        isSynthetic: false,
+      })
+      .returning();
+
+    res.status(201).json({ promotion: created[0] });
+  } catch (error) {
+    console.error('Create promotion error:', error);
+    res.status(500).json({ error: 'Unable to record promotion.' });
+  }
+});
+
 // ML Endpoints
 app.post('/api/ml/segment-customers', requireAuth, async (_req, res) => {
   try {
