@@ -1,0 +1,6 @@
+{
+  "name": "SmartRetail AI – Promotion & Inventory Planner",
+  "description": "AI-driven personalized promotion, demand forecasting, customer segmentation, and inventory alignment decision-support platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
