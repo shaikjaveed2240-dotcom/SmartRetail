@@ -1,0 +1,221 @@
+external_id,name,email,location,preferred_category,total_purchases,total_spending,recency_days,discount_usage_rate
+CUST-0001,Daniel Iyer,daniel.iyer.1@retaildemo.local,"Seattle, WA",Electronics,8,904,8,0.17
+CUST-0002,Arjun Brooks,arjun.brooks.2@retaildemo.local,"Chicago, IL",Apparel,21,3990,5,0.35
+CUST-0003,Sienna Mehta,sienna.mehta.3@retaildemo.local,"Boston, MA",Fitness & Gear,15,1935,7,0.31
+CUST-0004,Olivia Coleman,olivia.coleman.4@retaildemo.local,"Denver, CO",Fitness & Gear,17,1173,9,0.33
+CUST-0005,Mateo Park,mateo.park.5@retaildemo.local,"San Diego, CA",Fitness & Gear,9,477,34,0.87
+CUST-0006,Victor Park,victor.park.6@retaildemo.local,"Atlanta, GA",Electronics,5,680,25,0.56
+CUST-0007,Grace Foster,grace.foster.7@retaildemo.local,"Portland, OR",Footwear,4,664,25,0.87
+CUST-0008,Clara Reed,clara.reed.8@retaildemo.local,"New York, NY",Watches & Accessories,3,300,96,0.38
+CUST-0009,Olivia Sharma,olivia.sharma.9@retaildemo.local,"Minneapolis, MN",Apparel,3,432,77,0.54
+CUST-0010,Mateo Alvarez,mateo.alvarez.10@retaildemo.local,"Austin, TX",Watches & Accessories,16,1584,12,0.16
+CUST-0011,Caleb Chen,caleb.chen.11@retaildemo.local,"Seattle, WA",Electronics,8,608,11,0.17
+CUST-0012,Clara Patel,clara.patel.12@retaildemo.local,"Chicago, IL",Fitness & Gear,18,1710,10,0.28
+CUST-0013,Priya Alvarez,priya.alvarez.13@retaildemo.local,"Boston, MA",Apparel,13,1573,6,0.28
+CUST-0014,Daniel Reed,daniel.reed.14@retaildemo.local,"Denver, CO",Footwear,18,3348,17,0.3
+CUST-0015,Elena Singh,elena.singh.15@retaildemo.local,"San Diego, CA",Apparel,10,1450,30,0.79
+CUST-0016,Amara Chen,amara.chen.16@retaildemo.local,"Atlanta, GA",Home & Kitchen,5,840,41,0.68
+CUST-0017,Ava Foster,ava.foster.17@retaildemo.local,"Portland, OR",Fitness & Gear,6,840,21,0.62
+CUST-0018,Emma Rivera,emma.rivera.18@retaildemo.local,"New York, NY",Electronics,3,561,95,0.54
+CUST-0019,Julian Hayes,julian.hayes.19@retaildemo.local,"Minneapolis, MN",Footwear,4,516,118,0.6
+CUST-0020,Amara Rivera,amara.rivera.20@retaildemo.local,"Austin, TX",Home & Kitchen,15,1410,20,0.15
+CUST-0021,Nikhil Reed,nikhil.reed.21@retaildemo.local,"Seattle, WA",Watches & Accessories,10,1020,3,0.16
+CUST-0022,Emma Hayes,emma.hayes.22@retaildemo.local,"Chicago, IL",Fitness & Gear,15,2505,11,0.25
+CUST-0023,Victor Mehta,victor.mehta.23@retaildemo.local,"Boston, MA",Fitness & Gear,11,2123,16,0.39
+CUST-0024,Nikhil Rivera,nikhil.rivera.24@retaildemo.local,"Denver, CO",Apparel,15,3090,15,0.43
+CUST-0025,Caleb Mehta,caleb.mehta.25@retaildemo.local,"San Diego, CA",Footwear,5,880,40,0.57
+CUST-0026,Emma Alvarez,emma.alvarez.26@retaildemo.local,"Atlanta, GA",Watches & Accessories,4,776,15,0.68
+CUST-0027,Rohan Bennett,rohan.bennett.27@retaildemo.local,"Portland, OR",Apparel,4,352,17,0.82
+CUST-0028,Nadia Park,nadia.park.28@retaildemo.local,"New York, NY",Home & Kitchen,4,792,111,0.29
+CUST-0029,Maya Sharma,maya.sharma.29@retaildemo.local,"Minneapolis, MN",Fitness & Gear,4,720,83,0.34
+CUST-0030,Olivia Alvarez,olivia.alvarez.30@retaildemo.local,"Austin, TX",Home & Kitchen,12,2304,14,0.07
+CUST-0031,Emma Foster,emma.foster.31@retaildemo.local,"Seattle, WA",Watches & Accessories,9,1260,4,0.13
+CUST-0032,Leo Morgan,leo.morgan.32@retaildemo.local,"Chicago, IL",Fitness & Gear,15,2295,2,0.43
+CUST-0033,Caleb Nair,caleb.nair.33@retaildemo.local,"Boston, MA",Apparel,15,1725,14,0.4
+CUST-0034,Ethan Patel,ethan.patel.34@retaildemo.local,"Denver, CO",Fitness & Gear,13,1872,12,0.22
+CUST-0035,Chloe Alvarez,chloe.alvarez.35@retaildemo.local,"San Diego, CA",Fitness & Gear,7,413,36,0.55
+CUST-0036,Daniel Iyer,daniel.iyer.36@retaildemo.local,"Atlanta, GA",Electronics,8,1504,11,0.67
+CUST-0037,Clara Nair,clara.nair.37@retaildemo.local,"Portland, OR",Footwear,8,1184,38,0.65
+CUST-0038,Noah Sharma,noah.sharma.38@retaildemo.local,"New York, NY",Watches & Accessories,2,264,121,0.44
+CUST-0039,Priya Iyer,priya.iyer.39@retaildemo.local,"Minneapolis, MN",Apparel,4,416,107,0.29
+CUST-0040,Mateo Rodriguez,mateo.rodriguez.40@retaildemo.local,"Austin, TX",Electronics,8,784,3,0.13
+CUST-0041,Hannah Park,hannah.park.41@retaildemo.local,"Seattle, WA",Electronics,18,3636,14,0.08
+CUST-0042,Amara Morgan,amara.morgan.42@retaildemo.local,"Chicago, IL",Footwear,22,2310,5,0.31
+CUST-0043,Noah Singh,noah.singh.43@retaildemo.local,"Boston, MA",Fitness & Gear,22,2024,6,0.37
+CUST-0044,Emma Rivera,emma.rivera.44@retaildemo.local,"Denver, CO",Fitness & Gear,19,1178,11,0.19
+CUST-0045,Nadia Sullivan,nadia.sullivan.45@retaildemo.local,"San Diego, CA",Apparel,5,555,29,0.85
+CUST-0046,Liam Sharma,liam.sharma.46@retaildemo.local,"Atlanta, GA",Home & Kitchen,5,1045,21,0.77
+CUST-0047,Noah Sullivan,noah.sullivan.47@retaildemo.local,"Portland, OR",Fitness & Gear,11,1100,27,0.88
+CUST-0048,Mateo Hayes,mateo.hayes.48@retaildemo.local,"New York, NY",Electronics,4,320,72,0.51
+CUST-0049,Julian Patel,julian.patel.49@retaildemo.local,"Minneapolis, MN",Footwear,3,537,82,0.53
+CUST-0050,Elena Mehta,elena.mehta.50@retaildemo.local,"Austin, TX",Electronics,8,1616,4,0.1
+CUST-0051,Sienna Foster,sienna.foster.51@retaildemo.local,"Seattle, WA",Electronics,13,2457,23,0.14
+CUST-0052,Ethan Patel,ethan.patel.52@retaildemo.local,"Chicago, IL",Fitness & Gear,20,3200,4,0.2
+CUST-0053,Julian Kim,julian.kim.53@retaildemo.local,"Boston, MA",Footwear,17,901,2,0.27
+CUST-0054,Grace Sullivan,grace.sullivan.54@retaildemo.local,"Denver, CO",Apparel,10,2090,17,0.19
+CUST-0055,Olivia Alvarez,olivia.alvarez.55@retaildemo.local,"San Diego, CA",Footwear,7,1463,17,0.72
+CUST-0056,Liam Patel,liam.patel.56@retaildemo.local,"Atlanta, GA",Watches & Accessories,6,1206,38,0.69
+CUST-0057,Zoe Hayes,zoe.hayes.57@retaildemo.local,"Portland, OR",Apparel,5,520,42,0.79
+CUST-0058,Amara Sullivan,amara.sullivan.58@retaildemo.local,"New York, NY",Home & Kitchen,3,411,120,0.32
+CUST-0059,Grace Coleman,grace.coleman.59@retaildemo.local,"Minneapolis, MN",Fitness & Gear,3,486,122,0.55
+CUST-0060,Sophia Rodriguez,sophia.rodriguez.60@retaildemo.local,"Austin, TX",Home & Kitchen,14,2282,5,0.16
+CUST-0061,Kiran Mehta,kiran.mehta.61@retaildemo.local,"Seattle, WA",Electronics,18,3024,12,0.09
+CUST-0062,Zoe Hayes,zoe.hayes.62@retaildemo.local,"Chicago, IL",Footwear,12,2220,17,0.43
+CUST-0063,Maya Mehta,maya.mehta.63@retaildemo.local,"Boston, MA",Footwear,13,2574,8,0.38
+CUST-0064,Liam Foster,liam.foster.64@retaildemo.local,"Denver, CO",Fitness & Gear,10,680,12,0.36
+CUST-0065,Rohan Patel,rohan.patel.65@retaildemo.local,"San Diego, CA",Fitness & Gear,4,724,37,0.55
+CUST-0066,Hannah Coleman,hannah.coleman.66@retaildemo.local,"Atlanta, GA",Electronics,6,444,33,0.77
+CUST-0067,Elena Bennett,elena.bennett.67@retaildemo.local,"Portland, OR",Footwear,10,1390,36,0.64
+CUST-0068,Sienna Nair,sienna.nair.68@retaildemo.local,"New York, NY",Watches & Accessories,4,188,113,0.52
+CUST-0069,Ethan Hayes,ethan.hayes.69@retaildemo.local,"Minneapolis, MN",Apparel,3,309,84,0.48
+CUST-0070,Chloe Park,chloe.park.70@retaildemo.local,"Austin, TX",Home & Kitchen,10,580,20,0.07
+CUST-0071,Sienna Foster,sienna.foster.71@retaildemo.local,"Seattle, WA",Electronics,14,2898,24,0.16
+CUST-0072,Maya Singh,maya.singh.72@retaildemo.local,"Chicago, IL",Apparel,16,1824,4,0.41
+CUST-0073,Noah Brooks,noah.brooks.73@retaildemo.local,"Boston, MA",Footwear,19,3135,11,0.34
+CUST-0074,Daniel Morgan,daniel.morgan.74@retaildemo.local,"Denver, CO",Fitness & Gear,22,3630,9,0.22
+CUST-0075,Zoe Alvarez,zoe.alvarez.75@retaildemo.local,"San Diego, CA",Apparel,10,1570,27,0.58
+CUST-0076,Caleb Patel,caleb.patel.76@retaildemo.local,"Atlanta, GA",Home & Kitchen,10,800,25,0.62
+CUST-0077,Ethan Rivera,ethan.rivera.77@retaildemo.local,"Portland, OR",Fitness & Gear,10,1890,13,0.68
+CUST-0078,Ethan Mehta,ethan.mehta.78@retaildemo.local,"New York, NY",Electronics,3,351,65,0.58
+CUST-0079,Zoe Nair,zoe.nair.79@retaildemo.local,"Minneapolis, MN",Footwear,4,836,97,0.51
+CUST-0080,Leo Rodriguez,leo.rodriguez.80@retaildemo.local,"Austin, TX",Watches & Accessories,18,3492,17,0.14
+CUST-0081,Noah Mehta,noah.mehta.81@retaildemo.local,"Seattle, WA",Watches & Accessories,10,1940,11,0.17
+CUST-0082,Noah Morgan,noah.morgan.82@retaildemo.local,"Chicago, IL",Footwear,13,2145,5,0.34
+CUST-0083,Priya Patel,priya.patel.83@retaildemo.local,"Boston, MA",Footwear,13,1625,3,0.21
+CUST-0084,Victor Singh,victor.singh.84@retaildemo.local,"Denver, CO",Footwear,11,1650,9,0.41
+CUST-0085,Amara Rodriguez,amara.rodriguez.85@retaildemo.local,"San Diego, CA",Footwear,7,1316,17,0.82
+CUST-0086,Emma Singh,emma.singh.86@retaildemo.local,"Atlanta, GA",Watches & Accessories,8,560,39,0.57
+CUST-0087,Zoe Bennett,zoe.bennett.87@retaildemo.local,"Portland, OR",Apparel,10,530,39,0.58
+CUST-0088,Grace Reed,grace.reed.88@retaildemo.local,"New York, NY",Home & Kitchen,1,161,86,0.5
+CUST-0089,Caleb Chen,caleb.chen.89@retaildemo.local,"Minneapolis, MN",Fitness & Gear,3,180,63,0.49
+CUST-0090,Lucas Mehta,lucas.mehta.90@retaildemo.local,"Austin, TX",Electronics,16,1712,10,0.19
+CUST-0091,Mateo Hayes,mateo.hayes.91@retaildemo.local,"Seattle, WA",Watches & Accessories,9,1503,20,0.09
+CUST-0092,Zoe Singh,zoe.singh.92@retaildemo.local,"Chicago, IL",Apparel,22,1386,6,0.31
+CUST-0093,Nikhil Kim,nikhil.kim.93@retaildemo.local,"Boston, MA",Apparel,13,2483,12,0.37
+CUST-0094,Clara Sullivan,clara.sullivan.94@retaildemo.local,"Denver, CO",Fitness & Gear,12,1596,12,0.39
+CUST-0095,Ava Bennett,ava.bennett.95@retaildemo.local,"San Diego, CA",Fitness & Gear,10,1140,45,0.75
+CUST-0096,Chloe Reed,chloe.reed.96@retaildemo.local,"Atlanta, GA",Electronics,4,260,42,0.81
+CUST-0097,Grace Hayes,grace.hayes.97@retaildemo.local,"Portland, OR",Footwear,10,1580,30,0.59
+CUST-0098,Sienna Foster,sienna.foster.98@retaildemo.local,"New York, NY",Watches & Accessories,2,384,89,0.5
+CUST-0099,Ethan Reed,ethan.reed.99@retaildemo.local,"Minneapolis, MN",Apparel,3,387,75,0.25
+CUST-0100,Nadia Foster,nadia.foster.100@retaildemo.local,"Austin, TX",Watches & Accessories,12,2052,3,0.12
+CUST-0101,Julian Coleman,julian.coleman.101@retaildemo.local,"Seattle, WA",Watches & Accessories,16,1424,3,0.13
+CUST-0102,Clara Rodriguez,clara.rodriguez.102@retaildemo.local,"Chicago, IL",Footwear,21,3612,12,0.26
+CUST-0103,Maya Reed,maya.reed.103@retaildemo.local,"Boston, MA",Apparel,12,1428,4,0.26
+CUST-0104,Lucas Rivera,lucas.rivera.104@retaildemo.local,"Denver, CO",Footwear,14,2296,10,0.31
+CUST-0105,Victor Mehta,victor.mehta.105@retaildemo.local,"San Diego, CA",Apparel,10,1990,28,0.59
+CUST-0106,Maya Reed,maya.reed.106@retaildemo.local,"Atlanta, GA",Home & Kitchen,6,1086,33,0.68
+CUST-0107,Lucas Morgan,lucas.morgan.107@retaildemo.local,"Portland, OR",Fitness & Gear,7,371,36,0.72
+CUST-0108,Kiran Rivera,kiran.rivera.108@retaildemo.local,"New York, NY",Electronics,2,112,120,0.49
+CUST-0109,Grace Rodriguez,grace.rodriguez.109@retaildemo.local,"Minneapolis, MN",Footwear,3,183,124,0.35
+CUST-0110,Amara Patel,amara.patel.110@retaildemo.local,"Austin, TX",Electronics,14,1442,4,0.18
+CUST-0111,Noah Nair,noah.nair.111@retaildemo.local,"Seattle, WA",Watches & Accessories,15,885,5,0.07
+CUST-0112,Emma Mehta,emma.mehta.112@retaildemo.local,"Chicago, IL",Apparel,16,1280,7,0.34
+CUST-0113,Kiran Sharma,kiran.sharma.113@retaildemo.local,"Boston, MA",Footwear,13,1924,16,0.24
+CUST-0114,Nadia Park,nadia.park.114@retaildemo.local,"Denver, CO",Fitness & Gear,16,736,6,0.21
+CUST-0115,Sienna Coleman,sienna.coleman.115@retaildemo.local,"San Diego, CA",Footwear,7,917,30,0.63
+CUST-0116,Noah Chen,noah.chen.116@retaildemo.local,"Atlanta, GA",Watches & Accessories,5,330,24,0.69
+CUST-0117,Julian Brooks,julian.brooks.117@retaildemo.local,"Portland, OR",Apparel,8,1560,32,0.6
+CUST-0118,Caleb Sullivan,caleb.sullivan.118@retaildemo.local,"New York, NY",Home & Kitchen,3,519,89,0.44
+CUST-0119,Caleb Coleman,caleb.coleman.119@retaildemo.local,"Minneapolis, MN",Fitness & Gear,4,436,86,0.3
+CUST-0120,Maya Sharma,maya.sharma.120@retaildemo.local,"Austin, TX",Watches & Accessories,15,1515,13,0.06
+CUST-0121,Lucas Sullivan,lucas.sullivan.121@retaildemo.local,"Seattle, WA",Watches & Accessories,10,730,22,0.09
+CUST-0122,Grace Alvarez,grace.alvarez.122@retaildemo.local,"Chicago, IL",Apparel,10,1670,4,0.41
+CUST-0123,Caleb Park,caleb.park.123@retaildemo.local,"Boston, MA",Footwear,13,1118,8,0.34
+CUST-0124,Aarav Kim,aarav.kim.124@retaildemo.local,"Denver, CO",Fitness & Gear,19,1311,6,0.19
+CUST-0125,Rohan Reed,rohan.reed.125@retaildemo.local,"San Diego, CA",Fitness & Gear,5,570,18,0.63
+CUST-0126,Julian Nair,julian.nair.126@retaildemo.local,"Atlanta, GA",Electronics,7,1183,30,0.88
+CUST-0127,Nadia Foster,nadia.foster.127@retaildemo.local,"Portland, OR",Footwear,11,704,37,0.86
+CUST-0128,Caleb Reed,caleb.reed.128@retaildemo.local,"New York, NY",Watches & Accessories,1,146,93,0.38
+CUST-0129,Chloe Foster,chloe.foster.129@retaildemo.local,"Minneapolis, MN",Apparel,3,528,77,0.51
+CUST-0130,Chloe Brooks,chloe.brooks.130@retaildemo.local,"Austin, TX",Electronics,12,948,20,0.14
+CUST-0131,Arjun Sharma,arjun.sharma.131@retaildemo.local,"Seattle, WA",Watches & Accessories,15,1020,20,0.19
+CUST-0132,Maya Coleman,maya.coleman.132@retaildemo.local,"Chicago, IL",Apparel,19,2755,4,0.42
+CUST-0133,Ava Hayes,ava.hayes.133@retaildemo.local,"Boston, MA",Footwear,21,3003,15,0.28
+CUST-0134,Priya Morgan,priya.morgan.134@retaildemo.local,"Denver, CO",Apparel,16,3344,13,0.23
+CUST-0135,Zoe Sharma,zoe.sharma.135@retaildemo.local,"San Diego, CA",Apparel,11,1254,28,0.6
+CUST-0136,Leo Morgan,leo.morgan.136@retaildemo.local,"Atlanta, GA",Home & Kitchen,9,1296,45,0.72
+CUST-0137,Sophia Coleman,sophia.coleman.137@retaildemo.local,"Portland, OR",Fitness & Gear,6,1062,28,0.64
+CUST-0138,Daniel Kim,daniel.kim.138@retaildemo.local,"New York, NY",Electronics,1,80,105,0.43
+CUST-0139,Chloe Hayes,chloe.hayes.139@retaildemo.local,"Minneapolis, MN",Footwear,2,334,103,0.51
+CUST-0140,Grace Patel,grace.patel.140@retaildemo.local,"Austin, TX",Electronics,16,816,10,0.18
+CUST-0141,Noah Coleman,noah.coleman.141@retaildemo.local,"Seattle, WA",Home & Kitchen,8,624,12,0.09
+CUST-0142,Ava Bennett,ava.bennett.142@retaildemo.local,"Chicago, IL",Fitness & Gear,12,1068,14,0.2
+CUST-0143,Victor Morgan,victor.morgan.143@retaildemo.local,"Boston, MA",Apparel,20,3520,18,0.33
+CUST-0144,Leo Sharma,leo.sharma.144@retaildemo.local,"Denver, CO",Fitness & Gear,22,2816,17,0.35
+CUST-0145,Liam Chen,liam.chen.145@retaildemo.local,"San Diego, CA",Footwear,10,1500,43,0.71
+CUST-0146,Rohan Rivera,rohan.rivera.146@retaildemo.local,"Atlanta, GA",Watches & Accessories,10,1900,24,0.81
+CUST-0147,Rohan Foster,rohan.foster.147@retaildemo.local,"Portland, OR",Apparel,8,848,47,0.85
+CUST-0148,Grace Hayes,grace.hayes.148@retaildemo.local,"New York, NY",Home & Kitchen,1,112,60,0.51
+CUST-0149,Grace Patel,grace.patel.149@retaildemo.local,"Minneapolis, MN",Fitness & Gear,3,153,83,0.48
+CUST-0150,Emma Park,emma.park.150@retaildemo.local,"Austin, TX",Electronics,10,1590,14,0.15
+CUST-0151,Lucas Brooks,lucas.brooks.151@retaildemo.local,"Seattle, WA",Electronics,16,3152,16,0.07
+CUST-0152,Mateo Alvarez,mateo.alvarez.152@retaildemo.local,"Chicago, IL",Footwear,15,1305,6,0.41
+CUST-0153,Amara Sharma,amara.sharma.153@retaildemo.local,"Boston, MA",Fitness & Gear,19,2071,5,0.42
+CUST-0154,Liam Reed,liam.reed.154@retaildemo.local,"Denver, CO",Apparel,17,3196,10,0.27
+CUST-0155,Chloe Sharma,chloe.sharma.155@retaildemo.local,"San Diego, CA",Fitness & Gear,5,740,34,0.66
+CUST-0156,Elena Sullivan,elena.sullivan.156@retaildemo.local,"Atlanta, GA",Electronics,11,1243,28,0.82
+CUST-0157,Clara Singh,clara.singh.157@retaildemo.local,"Portland, OR",Footwear,8,936,33,0.82
+CUST-0158,Sophia Sharma,sophia.sharma.158@retaildemo.local,"New York, NY",Watches & Accessories,1,209,79,0.58
+CUST-0159,Priya Coleman,priya.coleman.159@retaildemo.local,"Minneapolis, MN",Apparel,1,72,120,0.46
+CUST-0160,Daniel Foster,daniel.foster.160@retaildemo.local,"Austin, TX",Watches & Accessories,16,1728,11,0.15
+CUST-0161,Grace Coleman,grace.coleman.161@retaildemo.local,"Seattle, WA",Home & Kitchen,18,3618,6,0.14
+CUST-0162,Aarav Sharma,aarav.sharma.162@retaildemo.local,"Chicago, IL",Apparel,11,2057,2,0.2
+CUST-0163,Maya Patel,maya.patel.163@retaildemo.local,"Boston, MA",Fitness & Gear,14,1288,10,0.25
+CUST-0164,Zoe Brooks,zoe.brooks.164@retaildemo.local,"Denver, CO",Fitness & Gear,10,1240,17,0.39
+CUST-0165,Hannah Morgan,hannah.morgan.165@retaildemo.local,"San Diego, CA",Apparel,5,360,31,0.86
+CUST-0166,Maya Reed,maya.reed.166@retaildemo.local,"Atlanta, GA",Home & Kitchen,4,568,36,0.66
+CUST-0167,Maya Patel,maya.patel.167@retaildemo.local,"Portland, OR",Fitness & Gear,7,1211,47,0.61
+CUST-0168,Lucas Sullivan,lucas.sullivan.168@retaildemo.local,"New York, NY",Electronics,2,360,94,0.38
+CUST-0169,Hannah Foster,hannah.foster.169@retaildemo.local,"Minneapolis, MN",Footwear,2,414,123,0.33
+CUST-0170,Amara Mehta,amara.mehta.170@retaildemo.local,"Austin, TX",Watches & Accessories,9,1548,23,0.15
+CUST-0171,Noah Rivera,noah.rivera.171@retaildemo.local,"Seattle, WA",Watches & Accessories,9,441,24,0.06
+CUST-0172,Emma Mehta,emma.mehta.172@retaildemo.local,"Chicago, IL",Fitness & Gear,16,3232,8,0.31
+CUST-0173,Mateo Rivera,mateo.rivera.173@retaildemo.local,"Boston, MA",Apparel,12,1032,13,0.38
+CUST-0174,Victor Sullivan,victor.sullivan.174@retaildemo.local,"Denver, CO",Fitness & Gear,17,833,3,0.3
+CUST-0175,Liam Hayes,liam.hayes.175@retaildemo.local,"San Diego, CA",Footwear,8,1200,30,0.78
+CUST-0176,Daniel Chen,daniel.chen.176@retaildemo.local,"Atlanta, GA",Watches & Accessories,4,636,30,0.87
+CUST-0177,Mateo Rivera,mateo.rivera.177@retaildemo.local,"Portland, OR",Apparel,4,356,28,0.56
+CUST-0178,Arjun Sullivan,arjun.sullivan.178@retaildemo.local,"New York, NY",Home & Kitchen,2,178,85,0.35
+CUST-0179,Nikhil Iyer,nikhil.iyer.179@retaildemo.local,"Minneapolis, MN",Fitness & Gear,1,107,107,0.33
+CUST-0180,Sophia Patel,sophia.patel.180@retaildemo.local,"Austin, TX",Watches & Accessories,9,1485,11,0.07
+CUST-0181,Rohan Singh,rohan.singh.181@retaildemo.local,"Seattle, WA",Electronics,11,1771,23,0.15
+CUST-0182,Mateo Sharma,mateo.sharma.182@retaildemo.local,"Chicago, IL",Fitness & Gear,19,3762,18,0.33
+CUST-0183,Aarav Coleman,aarav.coleman.183@retaildemo.local,"Boston, MA",Footwear,15,2745,3,0.38
+CUST-0184,Clara Foster,clara.foster.184@retaildemo.local,"Denver, CO",Footwear,17,2533,12,0.37
+CUST-0185,Emma Reed,emma.reed.185@retaildemo.local,"San Diego, CA",Fitness & Gear,11,1452,16,0.61
+CUST-0186,Victor Hayes,victor.hayes.186@retaildemo.local,"Atlanta, GA",Electronics,7,1393,22,0.7
+CUST-0187,Nikhil Iyer,nikhil.iyer.187@retaildemo.local,"Portland, OR",Footwear,6,1182,13,0.63
+CUST-0188,Nikhil Singh,nikhil.singh.188@retaildemo.local,"New York, NY",Watches & Accessories,3,390,81,0.51
+CUST-0189,Chloe Kim,chloe.kim.189@retaildemo.local,"Minneapolis, MN",Apparel,3,411,118,0.52
+CUST-0190,Julian Iyer,julian.iyer.190@retaildemo.local,"Austin, TX",Home & Kitchen,11,539,11,0.13
+CUST-0191,Victor Chen,victor.chen.191@retaildemo.local,"Seattle, WA",Electronics,15,1725,12,0.09
+CUST-0192,Noah Park,noah.park.192@retaildemo.local,"Chicago, IL",Footwear,11,770,14,0.42
+CUST-0193,Noah Rivera,noah.rivera.193@retaildemo.local,"Boston, MA",Fitness & Gear,10,670,11,0.3
+CUST-0194,Mateo Rodriguez,mateo.rodriguez.194@retaildemo.local,"Denver, CO",Apparel,14,2170,10,0.4
+CUST-0195,Elena Hayes,elena.hayes.195@retaildemo.local,"San Diego, CA",Apparel,7,392,11,0.83
+CUST-0196,Arjun Reed,arjun.reed.196@retaildemo.local,"Atlanta, GA",Home & Kitchen,9,1251,21,0.7
+CUST-0197,Ava Hayes,ava.hayes.197@retaildemo.local,"Portland, OR",Fitness & Gear,10,1430,43,0.63
+CUST-0198,Kiran Bennett,kiran.bennett.198@retaildemo.local,"New York, NY",Electronics,3,261,76,0.53
+CUST-0199,Elena Hayes,elena.hayes.199@retaildemo.local,"Minneapolis, MN",Footwear,3,393,63,0.44
+CUST-0200,Elena Chen,elena.chen.200@retaildemo.local,"Austin, TX",Watches & Accessories,10,2080,4,0.2
+CUST-0201,Clara Reed,clara.reed.201@retaildemo.local,"Seattle, WA",Electronics,12,1164,6,0.14
+CUST-0202,Emma Hayes,emma.hayes.202@retaildemo.local,"Chicago, IL",Apparel,13,702,15,0.3
+CUST-0203,Nadia Reed,nadia.reed.203@retaildemo.local,"Boston, MA",Fitness & Gear,15,2430,15,0.37
+CUST-0204,Grace Coleman,grace.coleman.204@retaildemo.local,"Denver, CO",Apparel,19,1539,8,0.37
+CUST-0205,Liam Kim,liam.kim.205@retaildemo.local,"San Diego, CA",Footwear,6,324,16,0.78
+CUST-0206,Noah Sharma,noah.sharma.206@retaildemo.local,"Atlanta, GA",Watches & Accessories,9,1080,33,0.77
+CUST-0207,Nadia Foster,nadia.foster.207@retaildemo.local,"Portland, OR",Apparel,5,430,18,0.68
+CUST-0208,Amara Reed,amara.reed.208@retaildemo.local,"New York, NY",Home & Kitchen,4,416,71,0.3
+CUST-0209,Maya Hayes,maya.hayes.209@retaildemo.local,"Minneapolis, MN",Fitness & Gear,2,268,104,0.48
+CUST-0210,Rohan Coleman,rohan.coleman.210@retaildemo.local,"Austin, TX",Watches & Accessories,12,2136,21,0.19
+CUST-0211,Daniel Nair,daniel.nair.211@retaildemo.local,"Seattle, WA",Electronics,15,2880,17,0.11
+CUST-0212,Nadia Coleman,nadia.coleman.212@retaildemo.local,"Chicago, IL",Fitness & Gear,11,2244,16,0.34
+CUST-0213,Elena Rivera,elena.rivera.213@retaildemo.local,"Boston, MA",Fitness & Gear,19,2603,17,0.41
+CUST-0214,Nikhil Chen,nikhil.chen.214@retaildemo.local,"Denver, CO",Apparel,21,3423,15,0.33
+CUST-0215,Ava Rivera,ava.rivera.215@retaildemo.local,"San Diego, CA",Fitness & Gear,8,1080,34,0.68
+CUST-0216,Arjun Reed,arjun.reed.216@retaildemo.local,"Atlanta, GA",Electronics,5,840,31,0.66
+CUST-0217,Caleb Foster,caleb.foster.217@retaildemo.local,"Portland, OR",Footwear,7,420,11,0.77
+CUST-0218,Clara Mehta,clara.mehta.218@retaildemo.local,"New York, NY",Watches & Accessories,3,351,119,0.46
+CUST-0219,Rohan Nair,rohan.nair.219@retaildemo.local,"Minneapolis, MN",Apparel,2,120,79,0.4
+CUST-0220,Mateo Hayes,mateo.hayes.220@retaildemo.local,"Austin, TX",Watches & Accessories,10,1980,21,0.14

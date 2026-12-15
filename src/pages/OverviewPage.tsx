@@ -24,6 +24,7 @@ import {
   YAxis,
 } from 'recharts';
 import { api, extractErrorMessage } from '../services/api.ts';
+import DatasetSwitcherBar from '../components/DatasetSwitcherBar.tsx';
 
 interface SummaryResponse {
   kpis: {
@@ -115,33 +116,30 @@ export default function OverviewPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    let active = true;
-    async function load() {
-      try {
-        setLoading(true);
-        const [sumRes, salesRes, invRes] = await Promise.all([
-          api.get<SummaryResponse>('/dashboard/summary'),
-          api.get<SalesChartsResponse>('/dashboard/sales'),
-          api.get<InventoryChartsResponse>('/dashboard/inventory'),
-        ]);
-        if (!active) return;
-        setSummary(sumRes.data);
-        setSales(salesRes.data);
-        setInvCharts(invRes.data);
-      } catch (err) {
-        if (active) setError(extractErrorMessage(err, 'Failed to load overview metrics.'));
-      } finally {
-        if (active) setLoading(false);
-      }
+  const loadOverview = async () => {
+    try {
+      setLoading(true);
+      setError(null);
+      const [sumRes, salesRes, invRes] = await Promise.all([
+        api.get<SummaryResponse>('/dashboard/summary'),
+        api.get<SalesChartsResponse>('/dashboard/sales'),
+        api.get<InventoryChartsResponse>('/dashboard/inventory'),
+      ]);
+      setSummary(sumRes.data);
+      setSales(salesRes.data);
+      setInvCharts(invRes.data);
+    } catch (err) {
+      setError(extractErrorMessage(err, 'Failed to load overview metrics.'));
+    } finally {
+      setLoading(false);
     }
-    load();
-    return () => {
-      active = false;
-    };
+  };
+
+  useEffect(() => {
+    loadOverview();
   }, []);
 
-  if (loading) {
+  if (loading && !summary) {
     return (
       <div className="space-y-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
@@ -232,6 +230,8 @@ export default function OverviewPage() {
           </Link>
         </div>
       </div>
+
+      <DatasetSwitcherBar variant="compact" onSwitched={() => loadOverview()} />
 
       {/* 6 KPI Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">

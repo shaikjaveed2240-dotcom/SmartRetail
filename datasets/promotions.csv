@@ -1,0 +1,211 @@
+external_id,name,product_sku,target_segment,discount_pct,start_date,end_date,historical_uplift_pct,revenue_generated,profit_generated
+PRM-0001,NovaPhone 15 Pro Member Exclusive,ELC-001,Frequent Buyers,10,2026-06-04,2026-06-16,24,30745.8,6425.8
+PRM-0002,PulsePods ANC Earbuds Bundle Uplift,ELC-002,Premium Customers,15,2026-07-07,2026-07-19,36.5,4432.75,1842.75
+PRM-0003,ProNoise Over-Ear Headphones Clearance Boost,ELC-003,Inactive Customers,20,2026-08-10,2026-08-22,35,17131.2,5263.2
+PRM-0004,Tactile Mechanical Keyboard Weekend Flash,ELC-004,Budget Shoppers,25,2026-09-13,2026-09-25,45.5,3386.25,1216.25
+PRM-0005,Precision Wireless Mouse Category Spotlight,ELC-005,Frequent Buyers,5,2026-10-02,2026-10-14,25.5,2949.75,1644.75
+PRM-0006,Apex USB-C Hub Seasonal Refresh,ELC-006,Premium Customers,10,2026-11-05,2026-11-17,24,4377.6,1166.4
+PRM-0007,Nano USB-C Hub Member Exclusive,ELC-007,Inactive Customers,15,2026-06-08,2026-06-20,35.5,943.5,268.25
+PRM-0008,Studio Desktop Mic Bundle Uplift,ELC-008,Budget Shoppers,20,2026-07-11,2026-07-23,36,2641.6,1266.2
+PRM-0009,Ultra Desktop Mic Clearance Boost,ELC-009,Frequent Buyers,25,2026-08-14,2026-08-26,43.5,15246,2291.52
+PRM-0010,ProMax Desktop Mic Weekend Flash,ELC-010,Premium Customers,5,2026-09-03,2026-09-15,20.5,5772.2,2031.12
+PRM-0011,Smart Desktop Mic Category Spotlight,ELC-011,Inactive Customers,10,2026-10-06,2026-10-18,23,18549,8912.7
+PRM-0012,Quantum Desktop Mic Seasonal Refresh,ELC-012,Budget Shoppers,15,2026-11-09,2026-11-21,34.5,7818.3,1826.46
+PRM-0013,Apex Desktop Mic Member Exclusive,ELC-013,Frequent Buyers,20,2026-06-12,2026-06-24,37,3410.4,577.68
+PRM-0014,Nano Desktop Mic Bundle Uplift,ELC-014,Premium Customers,25,2026-07-01,2026-07-13,40.5,3278.25,667.43
+PRM-0015,Studio GaN Charger V2 Clearance Boost,ELC-015,Inactive Customers,5,2026-08-04,2026-08-16,24.5,14158.8,6227.94
+PRM-0016,Ultra GaN Charger V2 Weekend Flash,ELC-016,Budget Shoppers,10,2026-09-07,2026-09-19,27,3124.8,1579.76
+PRM-0017,ProMax GaN Charger V2 Category Spotlight,ELC-017,Frequent Buyers,15,2026-10-10,2026-10-22,35.5,5592.15,2522.81
+PRM-0018,Smart GaN Charger V2 Seasonal Refresh,ELC-018,Premium Customers,20,2026-11-13,2026-11-25,36,4732,2344.3
+PRM-0019,Quantum GaN Charger V2 Member Exclusive,ELC-019,Inactive Customers,25,2026-06-02,2026-06-14,44.5,12348.75,966.54
+PRM-0020,Apex GaN Charger V2 Bundle Uplift,ELC-020,Budget Shoppers,5,2026-07-05,2026-07-17,19.5,4303.5,2002.5
+PRM-0021,Nano GaN Charger V2 Clearance Boost,ELC-021,Frequent Buyers,10,2026-08-08,2026-08-20,35,15819.3,7375.05
+PRM-0022,Studio Monitor Light V2 Weekend Flash,ELC-022,Premium Customers,15,2026-09-11,2026-09-23,40.5,5431.5,2087.1
+PRM-0023,Ultra Monitor Light V2 Category Spotlight,ELC-023,Inactive Customers,20,2026-10-14,2026-10-26,34,4140,933
+PRM-0024,ProMax Monitor Light V2 Seasonal Refresh,ELC-024,Budget Shoppers,25,2026-11-03,2026-11-15,51.5,3980.25,1369.67
+PRM-0025,Smart Monitor Light V2 Member Exclusive,ELC-025,Frequent Buyers,5,2026-06-06,2026-06-18,22.5,7185.8,1957.03
+PRM-0026,Quantum Monitor Light V2 Bundle Uplift,ELC-026,Premium Customers,10,2026-07-09,2026-07-21,31,5456.7,1937.34
+PRM-0027,Apex Monitor Light V2 Clearance Boost,ELC-027,Inactive Customers,15,2026-08-12,2026-08-24,36.5,1832.6,606.2
+PRM-0028,Nano Monitor Light V2 Weekend Flash,ELC-028,Budget Shoppers,20,2026-09-01,2026-09-13,45,5984,2221.12
+PRM-0029,Studio Power Bank V3 Category Spotlight,ELC-029,Frequent Buyers,25,2026-10-04,2026-10-16,42.5,1721.25,89.55
+PRM-0030,Ultra Power Bank V3 Seasonal Refresh,ELC-030,Premium Customers,5,2026-11-07,2026-11-19,23.5,9091.5,3300.66
+PRM-0031,ProMax Power Bank V3 Member Exclusive,ELC-031,Inactive Customers,10,2026-06-10,2026-06-22,24,3173.4,1364.48
+PRM-0032,Smart Power Bank V3 Bundle Uplift,ELC-032,Budget Shoppers,15,2026-07-13,2026-07-25,33.5,1874.25,564.9
+PRM-0033,Quantum Power Bank V3 Clearance Boost,ELC-033,Frequent Buyers,20,2026-08-02,2026-08-14,39,6246.4,2621.44
+PRM-0034,Apex Power Bank V3 Weekend Flash,ELC-034,Premium Customers,25,2026-09-05,2026-09-17,45.5,10183.5,1390.35
+PRM-0035,Nano Power Bank V3 Category Spotlight,ELC-035,Inactive Customers,5,2026-10-08,2026-10-20,18.5,5553.7,3147.36
+PRM-0036,AeroStride Running Shoes Seasonal Refresh,FTW-001,Budget Shoppers,10,2026-11-11,2026-11-23,25,9112.5,4012.5
+PRM-0037,Merino Cushioned Running Socks Member Exclusive,FTW-002,Frequent Buyers,15,2026-06-14,2026-06-26,33.5,1203.6,731.6
+PRM-0038,TrailGrip All-Terrain Boots Bundle Uplift,FTW-003,Premium Customers,20,2026-07-03,2026-07-15,45,12320,4224
+PRM-0039,Urban Court Low Sneakers Clearance Boost,FTW-004,Inactive Customers,25,2026-08-06,2026-08-18,41.5,7672.5,2836.5
+PRM-0040,Terra Road Trainer Weekend Flash,FTW-005,Budget Shoppers,5,2026-09-09,2026-09-21,28.5,4873.5,1883.7
+PRM-0041,Pulse Road Trainer Category Spotlight,FTW-006,Frequent Buyers,10,2026-10-12,2026-10-24,30,1458,523.8
+PRM-0042,Kinetic Road Trainer Seasonal Refresh,FTW-007,Premium Customers,15,2026-11-01,2026-11-13,40.5,5801.25,2033.85
+PRM-0043,Velocity Trail Shoe Member Exclusive,FTW-008,Inactive Customers,20,2026-06-04,2026-06-16,41,6001.6,2595.32
+PRM-0044,Summit Trail Shoe Bundle Uplift,FTW-009,Budget Shoppers,25,2026-07-07,2026-07-19,40.5,3736.5,1040.92
+PRM-0045,Cloud Trail Shoe Clearance Boost,FTW-010,Frequent Buyers,5,2026-08-10,2026-08-22,18.5,9712.8,3351.36
+PRM-0046,Stride Trail Shoe Weekend Flash,FTW-011,Premium Customers,10,2026-09-13,2026-09-25,32,10570.5,4926.42
+PRM-0047,Terra Trail Shoe Category Spotlight,FTW-012,Inactive Customers,15,2026-10-02,2026-10-14,32.5,8500,3266
+PRM-0048,Pulse Trail Shoe Seasonal Refresh,FTW-013,Budget Shoppers,20,2026-11-05,2026-11-17,34,9926.4,3729.92
+PRM-0049,Kinetic Trail Shoe Member Exclusive,FTW-014,Frequent Buyers,25,2026-06-08,2026-06-20,51.5,1963.5,928.62
+PRM-0050,Velocity Recovery Slide V2 Bundle Uplift,FTW-015,Premium Customers,5,2026-07-11,2026-07-23,23.5,3556.8,2111.85
+PRM-0051,Summit Recovery Slide V2 Clearance Boost,FTW-016,Inactive Customers,10,2026-08-14,2026-08-26,33,7142.4,4077.12
+PRM-0052,Cloud Recovery Slide V2 Weekend Flash,FTW-017,Budget Shoppers,15,2026-09-03,2026-09-15,38.5,2784.6,923
+PRM-0053,Stride Recovery Slide V2 Category Spotlight,FTW-018,Frequent Buyers,20,2026-10-06,2026-10-18,37,9907.2,3150.18
+PRM-0054,Terra Recovery Slide V2 Seasonal Refresh,FTW-019,Premium Customers,25,2026-11-09,2026-11-21,40.5,3570,1420.3
+PRM-0055,Pulse Recovery Slide V2 Member Exclusive,FTW-020,Inactive Customers,5,2026-06-12,2026-06-24,25.5,11559.6,5677.62
+PRM-0056,Kinetic Recovery Slide V2 Bundle Uplift,FTW-021,Budget Shoppers,10,2026-07-01,2026-07-13,28,1436.4,292.74
+PRM-0057,Velocity Knit Sneaker V2 Clearance Boost,FTW-022,Frequent Buyers,15,2026-08-04,2026-08-16,39.5,4088.5,2053.48
+PRM-0058,Summit Knit Sneaker V2 Weekend Flash,FTW-023,Premium Customers,20,2026-09-07,2026-09-19,38,10507.2,2543.64
+PRM-0059,Cloud Knit Sneaker V2 Category Spotlight,FTW-024,Inactive Customers,25,2026-10-10,2026-10-22,48.5,4016.25,401.1
+PRM-0060,Stride Knit Sneaker V2 Seasonal Refresh,FTW-025,Budget Shoppers,5,2026-11-13,2026-11-25,23.5,10054.8,3962.63
+PRM-0061,Terra Knit Sneaker V2 Member Exclusive,FTW-026,Frequent Buyers,10,2026-06-02,2026-06-14,28,8515.8,3320.82
+PRM-0062,Pulse Knit Sneaker V2 Bundle Uplift,FTW-027,Premium Customers,15,2026-07-05,2026-07-17,34.5,5071.95,1654.44
+PRM-0063,Kinetic Knit Sneaker V2 Clearance Boost,FTW-028,Inactive Customers,20,2026-08-08,2026-08-20,38,8702.4,1816.92
+PRM-0064,Velocity Arch Insole V3 Weekend Flash,FTW-029,Budget Shoppers,25,2026-09-11,2026-09-23,50.5,2772,540.96
+PRM-0065,Summit Arch Insole V3 Category Spotlight,FTW-030,Frequent Buyers,5,2026-10-14,2026-10-26,19.5,9657.7,2508.84
+PRM-0066,Cloud Arch Insole V3 Seasonal Refresh,FTW-031,Premium Customers,10,2026-11-03,2026-11-15,25,5202,1295.4
+PRM-0067,Stride Arch Insole V3 Member Exclusive,FTW-032,Inactive Customers,15,2026-06-06,2026-06-18,36.5,4437,1716.22
+PRM-0068,Terra Arch Insole V3 Bundle Uplift,FTW-033,Budget Shoppers,20,2026-07-09,2026-07-21,38,7392,1933.68
+PRM-0069,Pulse Arch Insole V3 Clearance Boost,FTW-034,Frequent Buyers,25,2026-08-12,2026-08-24,51.5,5550,2725
+PRM-0070,Kinetic Arch Insole V3 Weekend Flash,FTW-035,Premium Customers,5,2026-09-01,2026-09-13,22.5,4096.4,1489.4
+PRM-0071,Chronograph Heritage Watch Category Spotlight,WTC-001,Inactive Customers,10,2026-10-04,2026-10-16,31,14071.5,7109.5
+PRM-0072,Minimalist Titanium Watch Seasonal Refresh,WTC-002,Budget Shoppers,15,2026-11-07,2026-11-19,35.5,8453.25,3965.25
+PRM-0073,Italian Leather Watch Strap Member Exclusive,WTC-003,Frequent Buyers,20,2026-06-10,2026-06-22,44,3168,1760
+PRM-0074,Classic Field Watch Bundle Uplift,WTC-004,Premium Customers,25,2026-07-13,2026-07-25,39.5,13200,1770.4
+PRM-0075,Horizon Field Watch Clearance Boost,WTC-005,Inactive Customers,5,2026-08-02,2026-08-14,29.5,2267.65,657.51
+PRM-0076,Vanguard Field Watch Weekend Flash,WTC-006,Budget Shoppers,10,2026-09-05,2026-09-17,32,7335.9,2879.91
+PRM-0077,Atelier Field Watch Category Spotlight,WTC-007,Frequent Buyers,15,2026-10-08,2026-10-20,33.5,5571.75,2184.81
+PRM-0078,Heritage Card Wallet Seasonal Refresh,WTC-008,Premium Customers,20,2026-11-11,2026-11-23,34,3828,952.71
+PRM-0079,Sovereign Card Wallet Member Exclusive,WTC-009,Inactive Customers,25,2026-06-14,2026-06-26,42.5,5415,2504.96
+PRM-0080,Nordic Card Wallet Bundle Uplift,WTC-010,Budget Shoppers,5,2026-07-03,2026-07-15,29.5,1531.4,569.47
+PRM-0081,Classic Card Wallet Clearance Boost,WTC-011,Frequent Buyers,10,2026-08-06,2026-08-18,33,12312,5328.8
+PRM-0082,Horizon Card Wallet Weekend Flash,WTC-012,Premium Customers,15,2026-09-09,2026-09-21,28.5,4110.6,825.22
+PRM-0083,Vanguard Card Wallet Category Spotlight,WTC-013,Inactive Customers,20,2026-10-12,2026-10-24,34,744,314.03
+PRM-0084,Atelier Card Wallet Seasonal Refresh,WTC-014,Budget Shoppers,25,2026-11-01,2026-11-13,51.5,9610.5,3985.24
+PRM-0085,Heritage Sunglasses V2 Member Exclusive,WTC-015,Frequent Buyers,5,2026-06-04,2026-06-16,23.5,5532.8,2251.34
+PRM-0086,Sovereign Sunglasses V2 Bundle Uplift,WTC-016,Premium Customers,10,2026-07-07,2026-07-19,35,17884.8,9315
+PRM-0087,Nordic Sunglasses V2 Clearance Boost,WTC-017,Inactive Customers,15,2026-08-10,2026-08-22,33.5,10769.5,2179.1
+PRM-0088,Classic Sunglasses V2 Weekend Flash,WTC-018,Budget Shoppers,20,2026-09-13,2026-09-25,38,5243.2,579.71
+PRM-0089,Horizon Sunglasses V2 Category Spotlight,WTC-019,Frequent Buyers,25,2026-10-02,2026-10-14,39.5,9333,4071.16
+PRM-0090,Vanguard Sunglasses V2 Seasonal Refresh,WTC-020,Premium Customers,5,2026-11-05,2026-11-17,23.5,7694.05,2742.98
+PRM-0091,Atelier Sunglasses V2 Member Exclusive,WTC-021,Inactive Customers,10,2026-06-08,2026-06-20,25,17277.3,4861.62
+PRM-0092,Heritage Watch Roll V2 Bundle Uplift,WTC-022,Budget Shoppers,15,2026-07-11,2026-07-23,39.5,4141.2,991.8
+PRM-0093,Sovereign Watch Roll V2 Clearance Boost,WTC-023,Frequent Buyers,20,2026-08-14,2026-08-26,43,9027.2,2608.97
+PRM-0094,Nordic Watch Roll V2 Weekend Flash,WTC-024,Premium Customers,25,2026-09-03,2026-09-15,46.5,8545.5,1904.58
+PRM-0095,Classic Watch Roll V2 Category Spotlight,WTC-025,Inactive Customers,5,2026-10-06,2026-10-18,17.5,6992,2180.8
+PRM-0096,Horizon Watch Roll V2 Seasonal Refresh,WTC-026,Budget Shoppers,10,2026-11-09,2026-11-21,32,7932.6,4333.68
+PRM-0097,Vanguard Watch Roll V2 Member Exclusive,WTC-027,Frequent Buyers,15,2026-06-12,2026-06-24,29.5,7821.7,3876.88
+PRM-0098,Atelier Watch Roll V2 Bundle Uplift,WTC-028,Premium Customers,20,2026-07-01,2026-07-13,43,9494.4,4978.54
+PRM-0099,Heritage Steel Bracelet V3 Clearance Boost,WTC-029,Inactive Customers,25,2026-08-04,2026-08-16,40.5,8343,3751.38
+PRM-0100,Sovereign Steel Bracelet V3 Weekend Flash,WTC-030,Budget Shoppers,5,2026-09-07,2026-09-19,25.5,4742.4,1817.4
+PRM-0101,Nordic Steel Bracelet V3 Category Spotlight,WTC-031,Frequent Buyers,10,2026-10-10,2026-10-22,32,12652.2,4352.04
+PRM-0102,Classic Steel Bracelet V3 Seasonal Refresh,WTC-032,Premium Customers,15,2026-11-13,2026-11-25,28.5,6199.05,3130.05
+PRM-0103,Horizon Steel Bracelet V3 Member Exclusive,WTC-033,Inactive Customers,20,2026-06-02,2026-06-14,44,2252.8,1176.56
+PRM-0104,Vanguard Steel Bracelet V3 Bundle Uplift,WTC-034,Budget Shoppers,25,2026-07-05,2026-07-17,43.5,5044.5,1745.81
+PRM-0105,Atelier Steel Bracelet V3 Clearance Boost,WTC-035,Frequent Buyers,5,2026-08-08,2026-08-20,18.5,9310,3577.49
+PRM-0106,StormShield Packable Jacket Weekend Flash,APR-001,Premium Customers,10,2026-09-11,2026-09-23,26,10831.5,4855.5
+PRM-0107,Merino Crewneck Sweater Category Spotlight,APR-002,Inactive Customers,15,2026-10-14,2026-10-26,39.5,6647,2975
+PRM-0108,Essential Zip Hoodie Seasonal Refresh,APR-003,Budget Shoppers,20,2026-11-03,2026-11-15,41,792,141
+PRM-0109,Metro Zip Hoodie Member Exclusive,APR-004,Frequent Buyers,25,2026-06-06,2026-06-18,44.5,7158.75,2787.14
+PRM-0110,Breeze Zip Hoodie Bundle Uplift,APR-005,Premium Customers,5,2026-07-09,2026-07-21,26.5,5178.45,1825.28
+PRM-0111,Thermal Zip Hoodie Clearance Boost,APR-006,Inactive Customers,10,2026-08-12,2026-08-24,32,5272.2,2043.34
+PRM-0112,Tailored Zip Hoodie Weekend Flash,APR-007,Budget Shoppers,15,2026-09-01,2026-09-13,38.5,7905,2179.92
+PRM-0113,Alpine Chino Pant Category Spotlight,APR-008,Frequent Buyers,20,2026-10-04,2026-10-16,37,3937.6,1520.99
+PRM-0114,Core Chino Pant Seasonal Refresh,APR-009,Premium Customers,25,2026-11-07,2026-11-19,49.5,1566,540.27
+PRM-0115,Essential Chino Pant Member Exclusive,APR-010,Inactive Customers,5,2026-06-10,2026-06-22,17.5,5326.65,2482.21
+PRM-0116,Metro Chino Pant Bundle Uplift,APR-011,Budget Shoppers,10,2026-07-13,2026-07-25,31,6841.8,2905.14
+PRM-0117,Breeze Chino Pant Clearance Boost,APR-012,Frequent Buyers,15,2026-08-02,2026-08-14,36.5,7068.6,3156.12
+PRM-0118,Thermal Chino Pant Weekend Flash,APR-013,Premium Customers,20,2026-09-05,2026-09-17,44,4480,1039.5
+PRM-0119,Tailored Chino Pant Category Spotlight,APR-014,Inactive Customers,25,2026-10-08,2026-10-20,46.5,2550,1005.55
+PRM-0120,Alpine Crew Tee V2 Seasonal Refresh,APR-015,Budget Shoppers,5,2026-11-11,2026-11-23,19.5,3040.95,1442.43
+PRM-0121,Core Crew Tee V2 Member Exclusive,APR-016,Frequent Buyers,10,2026-06-14,2026-06-26,33,5985,1297.7
+PRM-0122,Essential Crew Tee V2 Bundle Uplift,APR-017,Premium Customers,15,2026-07-03,2026-07-15,40.5,7888,3538.8
+PRM-0123,Metro Crew Tee V2 Clearance Boost,APR-018,Inactive Customers,20,2026-08-06,2026-08-18,45,10735.2,2100.42
+PRM-0124,Breeze Crew Tee V2 Weekend Flash,APR-019,Budget Shoppers,25,2026-09-09,2026-09-21,40.5,2484,624.96
+PRM-0125,Thermal Crew Tee V2 Category Spotlight,APR-020,Frequent Buyers,5,2026-10-12,2026-10-24,23.5,5514.75,1415.07
+PRM-0126,Tailored Crew Tee V2 Seasonal Refresh,APR-021,Premium Customers,10,2026-11-01,2026-11-13,33,7686,3900.4
+PRM-0127,Alpine Fleece Pullover V2 Member Exclusive,APR-022,Inactive Customers,15,2026-06-04,2026-06-16,39.5,2356.2,718.08
+PRM-0128,Core Fleece Pullover V2 Bundle Uplift,APR-023,Budget Shoppers,20,2026-07-07,2026-07-19,42,4894.4,637.1
+PRM-0129,Essential Fleece Pullover V2 Clearance Boost,APR-024,Frequent Buyers,25,2026-08-10,2026-08-22,41.5,5001.75,1909.71
+PRM-0130,Metro Fleece Pullover V2 Weekend Flash,APR-025,Premium Customers,5,2026-09-13,2026-09-25,23.5,13320.9,5328.93
+PRM-0131,Breeze Fleece Pullover V2 Category Spotlight,APR-026,Inactive Customers,10,2026-10-02,2026-10-14,29,2187,865.08
+PRM-0132,Thermal Fleece Pullover V2 Seasonal Refresh,APR-027,Budget Shoppers,15,2026-11-05,2026-11-17,29.5,11666.25,4882.5
+PRM-0133,Tailored Fleece Pullover V2 Member Exclusive,APR-028,Frequent Buyers,20,2026-06-08,2026-06-20,38,14212,2353.65
+PRM-0134,Alpine Training Short V3 Bundle Uplift,APR-029,Premium Customers,25,2026-07-11,2026-07-23,47.5,4398.75,2133.48
+PRM-0135,Core Training Short V3 Clearance Boost,APR-030,Inactive Customers,5,2026-08-14,2026-08-26,24.5,6897,3528.6
+PRM-0136,Essential Training Short V3 Weekend Flash,APR-031,Budget Shoppers,10,2026-09-03,2026-09-15,23,17955,6456.2
+PRM-0137,Metro Training Short V3 Category Spotlight,APR-032,Frequent Buyers,15,2026-10-06,2026-10-18,37.5,8931.8,3552
+PRM-0138,Breeze Training Short V3 Seasonal Refresh,APR-033,Premium Customers,20,2026-11-09,2026-11-21,45,8712,3945.6
+PRM-0139,Thermal Training Short V3 Member Exclusive,APR-034,Inactive Customers,25,2026-06-12,2026-06-24,42.5,5562,2058.48
+PRM-0140,Tailored Training Short V3 Bundle Uplift,APR-035,Budget Shoppers,5,2026-07-01,2026-07-13,23.5,3231.9,986.58
+PRM-0141,Barista Precision Espresso Scale Clearance Boost,HMK-001,Frequent Buyers,10,2026-08-04,2026-08-16,28,1346.4,664.4
+PRM-0142,Pour-Over Gooseneck Kettle Weekend Flash,HMK-002,Premium Customers,15,2026-09-07,2026-09-19,33.5,2876.4,1220.4
+PRM-0143,Ceramic Matte Coffee Mug Set Category Spotlight,HMK-003,Inactive Customers,20,2026-10-10,2026-10-22,40,1513.6,739.6
+PRM-0144,Modern Coffee Grinder Seasonal Refresh,HMK-004,Budget Shoppers,25,2026-11-13,2026-11-25,45.5,3996,1256.15
+PRM-0145,Pure Coffee Grinder Member Exclusive,HMK-005,Frequent Buyers,5,2026-06-02,2026-06-14,17.5,5778.85,2411.87
+PRM-0146,Chef Coffee Grinder Bundle Uplift,HMK-006,Premium Customers,10,2026-07-05,2026-07-17,33,2713.5,1496.11
+PRM-0147,Lumina Coffee Grinder Clearance Boost,HMK-007,Inactive Customers,15,2026-08-08,2026-08-20,29.5,4554.3,1795.4
+PRM-0148,Artisan Cutting Board Weekend Flash,HMK-008,Budget Shoppers,20,2026-09-11,2026-09-23,44,5220,1506.6
+PRM-0149,Barista Cutting Board Category Spotlight,HMK-009,Frequent Buyers,25,2026-10-14,2026-10-26,51.5,2878.5,1300.36
+PRM-0150,Hearth Cutting Board Seasonal Refresh,HMK-010,Premium Customers,5,2026-11-03,2026-11-15,22.5,1516.2,504.84
+PRM-0151,Modern Cutting Board Member Exclusive,HMK-011,Inactive Customers,10,2026-06-06,2026-06-18,23,18216,5359.2
+PRM-0152,Pure Cutting Board Bundle Uplift,HMK-012,Budget Shoppers,15,2026-07-09,2026-07-21,37.5,6944.5,1130.5
+PRM-0153,Chef Cutting Board Clearance Boost,HMK-013,Frequent Buyers,20,2026-08-12,2026-08-24,39,6820.8,1479.87
+PRM-0154,Lumina Cutting Board Weekend Flash,HMK-014,Premium Customers,25,2026-09-01,2026-09-13,51.5,990,80
+PRM-0155,Artisan Table Lamp V2 Category Spotlight,HMK-015,Inactive Customers,5,2026-10-04,2026-10-16,20.5,2181.2,639.6
+PRM-0156,Barista Table Lamp V2 Seasonal Refresh,HMK-016,Budget Shoppers,10,2026-11-07,2026-11-19,30,4314.6,2453.78
+PRM-0157,Hearth Table Lamp V2 Member Exclusive,HMK-017,Frequent Buyers,15,2026-06-10,2026-06-22,33.5,3143.3,1617.23
+PRM-0158,Modern Table Lamp V2 Bundle Uplift,HMK-018,Premium Customers,20,2026-07-13,2026-07-25,40,9985.6,4582.79
+PRM-0159,Pure Table Lamp V2 Clearance Boost,HMK-019,Inactive Customers,25,2026-08-02,2026-08-14,48.5,10106.25,675.29
+PRM-0160,Chef Table Lamp V2 Weekend Flash,HMK-020,Budget Shoppers,5,2026-09-05,2026-09-17,23.5,4705.35,2281.5
+PRM-0161,Lumina Table Lamp V2 Category Spotlight,HMK-021,Frequent Buyers,10,2026-10-08,2026-10-20,24,6336,3173.28
+PRM-0162,Artisan Santoku Knife V2 Seasonal Refresh,HMK-022,Premium Customers,15,2026-11-11,2026-11-23,32.5,4025.6,958.08
+PRM-0163,Barista Santoku Knife V2 Member Exclusive,HMK-023,Inactive Customers,20,2026-06-14,2026-06-26,43,6864,2839.32
+PRM-0164,Hearth Santoku Knife V2 Bundle Uplift,HMK-024,Budget Shoppers,25,2026-07-03,2026-07-15,39.5,1794,109.48
+PRM-0165,Modern Santoku Knife V2 Clearance Boost,HMK-025,Frequent Buyers,5,2026-08-06,2026-08-18,19.5,2758.8,1069.2
+PRM-0166,Pure Santoku Knife V2 Weekend Flash,HMK-026,Premium Customers,10,2026-09-09,2026-09-21,24,12987,2763.16
+PRM-0167,Chef Santoku Knife V2 Category Spotlight,HMK-027,Inactive Customers,15,2026-10-12,2026-10-24,32.5,5060.9,1370.2
+PRM-0168,Lumina Santoku Knife V2 Seasonal Refresh,HMK-028,Budget Shoppers,20,2026-11-01,2026-11-13,43,6787.2,1270.08
+PRM-0169,Artisan Glass Carafe V3 Member Exclusive,HMK-029,Frequent Buyers,25,2026-06-04,2026-06-16,51.5,3726,665.01
+PRM-0170,Barista Glass Carafe V3 Bundle Uplift,HMK-030,Premium Customers,5,2026-07-07,2026-07-19,29.5,2424.4,840.42
+PRM-0171,Hearth Glass Carafe V3 Clearance Boost,HMK-031,Inactive Customers,10,2026-08-10,2026-08-22,35,10351.8,4020.02
+PRM-0172,Modern Glass Carafe V3 Weekend Flash,HMK-032,Budget Shoppers,15,2026-09-13,2026-09-25,32.5,13600,5044
+PRM-0173,Pure Glass Carafe V3 Category Spotlight,HMK-033,Frequent Buyers,20,2026-10-02,2026-10-14,36,7884,1266.55
+PRM-0174,Chef Glass Carafe V3 Seasonal Refresh,HMK-034,Premium Customers,25,2026-11-05,2026-11-17,49.5,2369.25,281.58
+PRM-0175,Lumina Glass Carafe V3 Member Exclusive,HMK-035,Inactive Customers,5,2026-06-08,2026-06-20,23.5,11143.5,2793.81
+PRM-0176,Insulated Trail Flask 32oz Bundle Uplift,FIT-001,Budget Shoppers,10,2026-07-11,2026-07-23,27,1641.6,969.6
+PRM-0177,GripPro Eco Yoga Mat Clearance Boost,FIT-002,Frequent Buyers,15,2026-08-14,2026-08-26,28.5,4442.1,2097.1
+PRM-0178,Aero Foam Roller Weekend Flash,FIT-003,Premium Customers,20,2026-09-03,2026-09-15,46,14662.4,2150.38
+PRM-0179,Summit Foam Roller Category Spotlight,FIT-004,Inactive Customers,25,2026-10-06,2026-10-18,40.5,4866.75,256.41
+PRM-0180,Prime Foam Roller Seasonal Refresh,FIT-005,Budget Shoppers,5,2026-11-09,2026-11-21,28.5,3298.4,1531.88
+PRM-0181,Recovery Foam Roller Member Exclusive,FIT-006,Frequent Buyers,10,2026-06-12,2026-06-24,30,10354.5,3191.31
+PRM-0182,Active Foam Roller Bundle Uplift,FIT-007,Premium Customers,15,2026-07-01,2026-07-13,38.5,5433.2,2052.96
+PRM-0183,Enduro Resistance Kit Clearance Boost,FIT-008,Inactive Customers,20,2026-08-04,2026-08-16,39,2529.6,305.04
+PRM-0184,Flex Resistance Kit Weekend Flash,FIT-009,Budget Shoppers,25,2026-09-07,2026-09-19,43.5,12012,3765.3
+PRM-0185,Aero Resistance Kit Category Spotlight,FIT-010,Frequent Buyers,5,2026-10-10,2026-10-22,25.5,8379,2068.29
+PRM-0186,Summit Resistance Kit Seasonal Refresh,FIT-011,Premium Customers,10,2026-11-13,2026-11-25,24,6198.3,3071.46
+PRM-0187,Prime Resistance Kit Member Exclusive,FIT-012,Inactive Customers,15,2026-06-02,2026-06-14,37.5,5297.2,810.92
+PRM-0188,Recovery Resistance Kit Bundle Uplift,FIT-013,Budget Shoppers,20,2026-07-05,2026-07-17,46,4320,2224.5
+PRM-0189,Active Resistance Kit Clearance Boost,FIT-014,Frequent Buyers,25,2026-08-08,2026-08-20,51.5,8316,1075.41
+PRM-0190,Enduro Jump Rope V2 Weekend Flash,FIT-015,Premium Customers,5,2026-09-11,2026-09-23,23.5,11846.5,3091.4
+PRM-0191,Flex Jump Rope V2 Category Spotlight,FIT-016,Inactive Customers,10,2026-10-14,2026-10-26,30,17636.4,10015.12
+PRM-0192,Aero Jump Rope V2 Seasonal Refresh,FIT-017,Budget Shoppers,15,2026-11-03,2026-11-15,34.5,1989,448.92
+PRM-0193,Summit Jump Rope V2 Member Exclusive,FIT-018,Frequent Buyers,20,2026-06-06,2026-06-18,34,14440,7429
+PRM-0194,Prime Jump Rope V2 Bundle Uplift,FIT-019,Premium Customers,25,2026-07-09,2026-07-21,48.5,3579.75,582.75
+PRM-0195,Recovery Jump Rope V2 Clearance Boost,FIT-020,Inactive Customers,5,2026-08-12,2026-08-24,22.5,1960.8,1032.48
+PRM-0196,Active Jump Rope V2 Weekend Flash,FIT-021,Budget Shoppers,10,2026-09-01,2026-09-13,32,6160.5,1511.45
+PRM-0197,Enduro Daypack 24L V2 Category Spotlight,FIT-022,Frequent Buyers,15,2026-10-04,2026-10-16,30.5,9996,3207.2
+PRM-0198,Flex Daypack 24L V2 Seasonal Refresh,FIT-023,Premium Customers,20,2026-11-07,2026-11-19,37,11224,3154.92
+PRM-0199,Aero Daypack 24L V2 Member Exclusive,FIT-024,Inactive Customers,25,2026-06-10,2026-06-22,42.5,11925,1602
+PRM-0200,Summit Daypack 24L V2 Bundle Uplift,FIT-025,Budget Shoppers,5,2026-07-13,2026-07-25,24.5,3343.05,1968.57
+PRM-0201,Prime Daypack 24L V2 Clearance Boost,FIT-026,Frequent Buyers,10,2026-08-02,2026-08-14,29,2157.3,605.37
+PRM-0202,Recovery Daypack 24L V2 Weekend Flash,FIT-027,Premium Customers,15,2026-09-05,2026-09-17,31.5,11162.2,2313.51
+PRM-0203,Active Daypack 24L V2 Category Spotlight,FIT-028,Inactive Customers,20,2026-10-08,2026-10-20,35,2745.6,1038.18
+PRM-0204,Enduro Gym Duffel V3 Seasonal Refresh,FIT-029,Budget Shoppers,25,2026-11-11,2026-11-23,45.5,3055.5,832.44
+PRM-0205,Flex Gym Duffel V3 Member Exclusive,FIT-030,Frequent Buyers,5,2026-06-14,2026-06-26,25.5,919.6,321.64
+PRM-0206,Aero Gym Duffel V3 Bundle Uplift,FIT-031,Premium Customers,10,2026-07-03,2026-07-15,28,2351.7,891.77
+PRM-0207,Summit Gym Duffel V3 Clearance Boost,FIT-032,Inactive Customers,15,2026-08-06,2026-08-18,30.5,10316.45,5519.42
+PRM-0208,Prime Gym Duffel V3 Weekend Flash,FIT-033,Budget Shoppers,20,2026-09-09,2026-09-21,41,3985.6,893
+PRM-0209,Recovery Gym Duffel V3 Category Spotlight,FIT-034,Frequent Buyers,25,2026-10-12,2026-10-24,43.5,8342.25,1464.61
+PRM-0210,Active Gym Duffel V3 Seasonal Refresh,FIT-035,Premium Customers,5,2026-11-01,2026-11-13,28.5,6982.5,4137

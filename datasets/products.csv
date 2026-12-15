@@ -1,0 +1,211 @@
+sku,name,category_name,selling_price,cost_price,available_stock,reorder_level,excess_threshold
+ELC-001,NovaPhone 15 Pro,Electronics,899,640,95,20,160
+ELC-002,PulsePods ANC Earbuds,Electronics,149,74,260,30,180
+ELC-003,ProNoise Over-Ear Headphones,Electronics,249,138,16,25,150
+ELC-004,Tactile Mechanical Keyboard,Electronics,129,62,210,25,170
+ELC-005,Precision Wireless Mouse,Electronics,69,29,245,30,180
+ELC-006,Apex USB-C Hub,Electronics,152,100.35,248,25,170
+ELC-007,Nano USB-C Hub,Electronics,30,18.25,338,25,170
+ELC-008,Studio Desktop Mic,Electronics,127,52.9,199,25,170
+ELC-009,Ultra Desktop Mic,Electronics,242,154.22,224,25,170
+ELC-010,ProMax Desktop Mic,Electronics,196,120.68,0,25,170
+ELC-011,Smart Desktop Mic,Electronics,229,107.07,8,25,170
+ELC-012,Quantum Desktop Mic,Electronics,126,82.08,15,25,170
+ELC-013,Apex Desktop Mic,Electronics,49,32.56,81,25,170
+ELC-014,Nano Desktop Mic,Electronics,141,84.22,122,25,170
+ELC-015,Studio GaN Charger V2,Electronics,216,114.94,114,25,170
+ELC-016,Ultra GaN Charger V2,Electronics,124,55.18,278,25,170
+ELC-017,ProMax GaN Charger V2,Electronics,153,71.38,256,25,170
+ELC-018,Smart GaN Charger V2,Electronics,169,68.22,240,25,170
+ELC-019,Quantum GaN Charger V2,Electronics,185,127.89,238,25,170
+ELC-020,Apex GaN Charger V2,Electronics,151,76.7,0,25,170
+ELC-021,Nano GaN Charger V2,Electronics,217,104.25,10,25,170
+ELC-022,Studio Monitor Light V2,Electronics,142,74.32,9,25,170
+ELC-023,Ultra Monitor Light V2,Electronics,69,42.76,131,25,170
+ELC-024,ProMax Monitor Light V2,Electronics,183,90.02,111,25,170
+ELC-025,Smart Monitor Light V2,Electronics,244,168.67,137,25,170
+ELC-026,Quantum Monitor Light V2,Electronics,129,74.88,197,25,170
+ELC-027,Apex Monitor Light V2,Electronics,77,43.8,307,25,170
+ELC-028,Nano Monitor Light V2,Electronics,170,85.52,210,25,170
+ELC-029,Studio Power Bank V3,Electronics,51,36.26,320,25,170
+ELC-030,Ultra Power Bank V3,Electronics,145,87.74,0,25,170
+ELC-031,ProMax Power Bank V3,Electronics,86,44.12,8,25,170
+ELC-032,Smart Power Bank V3,Electronics,63,37.41,12,25,170
+ELC-033,Quantum Power Bank V3,Electronics,244,113.28,68,25,170
+ELC-034,Apex Power Bank V3,Electronics,146,94.55,73,25,170
+ELC-035,Nano Power Bank V3,Electronics,74,30.46,80,25,170
+FTW-001,AeroStride Running Shoes,Footwear,135,68,15,25,150
+FTW-002,Merino Cushioned Running Socks,Footwear,24,8,310,40,200
+FTW-003,TrailGrip All-Terrain Boots,Footwear,175,92,240,20,160
+FTW-004,Urban Court Low Sneakers,Footwear,110,52,140,25,180
+FTW-005,Terra Road Trainer,Footwear,57,33.22,130,25,170
+FTW-006,Pulse Road Trainer,Footwear,30,17.3,278,25,170
+FTW-007,Kinetic Road Trainer,Footwear,75,41.4,261,25,170
+FTW-008,Velocity Trail Shoe,Footwear,121,54.94,294,25,170
+FTW-009,Summit Trail Shoe,Footwear,94,50.86,196,25,170
+FTW-010,Cloud Trail Shoe,Footwear,213,132.53,0,25,170
+FTW-011,Stride Trail Shoe,Footwear,145,69.68,8,25,170
+FTW-012,Terra Trail Shoe,Footwear,200,104.68,9,25,170
+FTW-013,Pulse Trail Shoe,Footwear,132,65.92,139,25,170
+FTW-014,Kinetic Trail Shoe,Footwear,34,13.44,145,25,170
+FTW-015,Velocity Recovery Slide V2,Footwear,96,37.05,109,25,170
+FTW-016,Summit Recovery Slide V2,Footwear,128,49.44,314,25,170
+FTW-017,Cloud Recovery Slide V2,Footwear,63,35.8,310,25,170
+FTW-018,Stride Recovery Slide V2,Footwear,144,78.57,257,25,170
+FTW-019,Terra Recovery Slide V2,Footwear,68,30.71,327,25,170
+FTW-020,Pulse Recovery Slide V2,Footwear,156,75.41,0,25,170
+FTW-021,Kinetic Recovery Slide V2,Footwear,38,27.23,11,25,170
+FTW-022,Velocity Knit Sneaker V2,Footwear,185,78.27,18,25,170
+FTW-023,Summit Knit Sneaker V2,Footwear,199,120.66,90,25,170
+FTW-024,Cloud Knit Sneaker V2,Footwear,153,103.29,92,25,170
+FTW-025,Stride Knit Sneaker V2,Footwear,216,124.33,122,25,170
+FTW-026,Terra Knit Sneaker V2,Footwear,166,91.14,197,25,170
+FTW-027,Pulse Knit Sneaker V2,Footwear,117,67.01,303,25,170
+FTW-028,Kinetic Knit Sneaker V2,Footwear,222,140.52,329,25,170
+FTW-029,Velocity Arch Insole V3,Footwear,44,26.56,211,25,170
+FTW-030,Summit Arch Insole V3,Footwear,221,155.41,0,25,170
+FTW-031,Cloud Arch Insole V3,Footwear,170,114.9,22,25,170
+FTW-032,Stride Arch Insole V3,Footwear,90,46.91,8,25,170
+FTW-033,Terra Arch Insole V3,Footwear,110,64.98,72,25,170
+FTW-034,Pulse Arch Insole V3,Footwear,148,56.5,144,25,170
+FTW-035,Kinetic Arch Insole V3,Footwear,98,59.25,81,25,170
+WTC-001,Chronograph Heritage Watch,Watches & Accessories,265,118,300,20,160
+WTC-002,Minimalist Titanium Watch,Watches & Accessories,195,88,255,20,150
+WTC-003,Italian Leather Watch Strap,Watches & Accessories,45,16,280,30,180
+WTC-004,Classic Field Watch,Watches & Accessories,220,142.87,107,25,170
+WTC-005,Horizon Field Watch,Watches & Accessories,77,51.94,68,25,170
+WTC-006,Vanguard Field Watch,Watches & Accessories,247,135.03,277,25,170
+WTC-007,Atelier Field Watch,Watches & Accessories,115,59.42,237,25,170
+WTC-008,Heritage Card Wallet,Watches & Accessories,145,87.13,185,25,170
+WTC-009,Sovereign Card Wallet,Watches & Accessories,95,38.29,284,25,170
+WTC-010,Nordic Card Wallet,Watches & Accessories,52,31.03,0,25,170
+WTC-011,Classic Card Wallet,Watches & Accessories,171,87.29,12,25,170
+WTC-012,Horizon Card Wallet,Watches & Accessories,78,52.99,15,25,170
+WTC-013,Vanguard Card Wallet,Watches & Accessories,30,13.87,92,25,170
+WTC-014,Atelier Card Wallet,Watches & Accessories,149,65.41,89,25,170
+WTC-015,Heritage Sunglasses V2,Watches & Accessories,224,126.21,84,25,170
+WTC-016,Sovereign Sunglasses V2,Watches & Accessories,216,93.15,196,25,170
+WTC-017,Nordic Sunglasses V2,Watches & Accessories,181,122.72,328,25,170
+WTC-018,Classic Sunglasses V2,Watches & Accessories,226,160.81,206,25,170
+WTC-019,Horizon Sunglasses V2,Watches & Accessories,183,77.38,328,25,170
+WTC-020,Vanguard Sunglasses V2,Watches & Accessories,91,55.63,0,25,170
+WTC-021,Atelier Sunglasses V2,Watches & Accessories,237,153.28,22,25,170
+WTC-022,Heritage Watch Roll V2,Watches & Accessories,56,36.2,20,25,170
+WTC-023,Sovereign Watch Roll V2,Watches & Accessories,124,70.53,142,25,170
+WTC-024,Nordic Watch Roll V2,Watches & Accessories,211,122.98,123,25,170
+WTC-025,Classic Watch Roll V2,Watches & Accessories,184,120.28,87,25,170
+WTC-026,Horizon Watch Roll V2,Watches & Accessories,113,46.14,197,25,170
+WTC-027,Vanguard Watch Roll V2,Watches & Accessories,214,91.74,191,25,170
+WTC-028,Atelier Watch Roll V2,Watches & Accessories,138,52.51,215,25,170
+WTC-029,Heritage Steel Bracelet V3,Watches & Accessories,206,85.03,307,25,170
+WTC-030,Sovereign Steel Bracelet V3,Watches & Accessories,192,112.5,0,25,170
+WTC-031,Nordic Steel Bracelet V3,Watches & Accessories,213,125.76,11,25,170
+WTC-032,Classic Steel Bracelet V3,Watches & Accessories,221,93,19,25,170
+WTC-033,Horizon Steel Bracelet V3,Watches & Accessories,32,12.23,137,25,170
+WTC-034,Vanguard Steel Bracelet V3,Watches & Accessories,114,55.91,135,25,170
+WTC-035,Atelier Steel Bracelet V3,Watches & Accessories,200,116.99,78,25,170
+APR-001,StormShield Packable Jacket,Apparel,145,72,230,25,160
+APR-002,Merino Crewneck Sweater,Apparel,115,54,195,25,160
+APR-003,Essential Zip Hoodie,Apparel,33,21.7,100,25,170
+APR-004,Metro Zip Hoodie,Apparel,115,52.67,123,25,170
+APR-005,Breeze Zip Hoodie,Apparel,237,145.79,83,25,170
+APR-006,Thermal Zip Hoodie,Apparel,101,55.67,255,25,170
+APR-007,Tailored Zip Hoodie,Apparel,150,92.34,235,25,170
+APR-008,Alpine Chino Pant,Apparel,214,105.07,247,25,170
+APR-009,Core Chino Pant,Apparel,72,35.37,237,25,170
+APR-010,Essential Chino Pant,Apparel,63,31.96,0,25,170
+APR-011,Metro Chino Pant,Apparel,181,93.73,14,25,170
+APR-012,Breeze Chino Pant,Apparel,189,88.92,20,25,170
+APR-013,Thermal Chino Pant,Apparel,80,49.15,84,25,170
+APR-014,Tailored Chino Pant,Apparel,40,18.17,85,25,170
+APR-015,Alpine Crew Tee V2,Apparel,97,48.44,76,25,170
+APR-016,Core Crew Tee V2,Apparel,70,49.34,230,25,170
+APR-017,Essential Crew Tee V2,Apparel,232,108.73,247,25,170
+APR-018,Metro Crew Tee V2,Apparel,213,137.06,237,25,170
+APR-019,Breeze Crew Tee V2,Apparel,46,25.82,276,25,170
+APR-020,Thermal Crew Tee V2,Apparel,215,151.84,0,25,170
+APR-021,Tailored Crew Tee V2,Apparel,244,108.16,20,25,170
+APR-022,Alpine Fleece Pullover V2,Apparel,84,49.64,15,25,170
+APR-023,Core Fleece Pullover V2,Apparel,133,92.55,120,25,170
+APR-024,Essential Fleece Pullover V2,Apparel,247,114.52,101,25,170
+APR-025,Metro Fleece Pullover V2,Apparel,246,140.21,70,25,170
+APR-026,Breeze Fleece Pullover V2,Apparel,45,24.48,309,25,170
+APR-027,Thermal Fleece Pullover V2,Apparel,183,90.45,213,25,170
+APR-028,Tailored Fleece Pullover V2,Apparel,209,139.51,226,25,170
+APR-029,Alpine Training Short V3,Apparel,85,32.83,321,25,170
+APR-030,Core Training Short V3,Apparel,121,56.14,0,25,170
+APR-031,Essential Training Short V3,Apparel,210,121.04,19,25,170
+APR-032,Metro Training Short V3,Apparel,142,72.7,18,25,170
+APR-033,Breeze Training Short V3,Apparel,121,52.96,84,25,170
+APR-034,Thermal Training Short V3,Apparel,103,48.66,144,25,170
+APR-035,Tailored Training Short V3,Apparel,42,27.72,121,25,170
+HMK-001,Barista Precision Espresso Scale,Home & Kitchen,68,31,225,20,160
+HMK-002,Pour-Over Gooseneck Kettle,Home & Kitchen,94,46,112,20,150
+HMK-003,Ceramic Matte Coffee Mug Set,Home & Kitchen,44,18,270,30,180
+HMK-004,Modern Coffee Grinder,Home & Kitchen,144,74.05,139,25,170
+HMK-005,Pure Coffee Grinder,Home & Kitchen,77,42.62,105,25,170
+HMK-006,Chef Coffee Grinder,Home & Kitchen,45,18.17,286,25,170
+HMK-007,Lumina Coffee Grinder,Home & Kitchen,114,58.7,214,25,170
+HMK-008,Artisan Cutting Board,Home & Kitchen,145,82.52,298,25,170
+HMK-009,Barista Cutting Board,Home & Kitchen,101,41.53,199,25,170
+HMK-010,Hearth Cutting Board,Home & Kitchen,57,36.12,0,25,170
+HMK-011,Modern Cutting Board,Home & Kitchen,230,146.1,20,25,170
+HMK-012,Pure Cutting Board,Home & Kitchen,215,153,13,25,170
+HMK-013,Chef Cutting Board,Home & Kitchen,98,61.39,94,25,170
+HMK-014,Lumina Cutting Board,Home & Kitchen,30,21.51,140,25,170
+HMK-015,Artisan Table Lamp V2,Home & Kitchen,56,37.6,130,25,170
+HMK-016,Barista Table Lamp V2,Home & Kitchen,141,54.73,256,25,170
+HMK-017,Hearth Table Lamp V2,Home & Kitchen,86,35.49,230,25,170
+HMK-018,Modern Table Lamp V2,Home & Kitchen,158,68.39,249,25,170
+HMK-019,Pure Table Lamp V2,Home & Kitchen,175,122.48,215,25,170
+HMK-020,Chef Table Lamp V2,Home & Kitchen,127,62.15,0,25,170
+HMK-021,Lumina Table Lamp V2,Home & Kitchen,80,35.94,9,25,170
+HMK-022,Artisan Santoku Knife V2,Home & Kitchen,148,95.86,16,25,170
+HMK-023,Barista Santoku Knife V2,Home & Kitchen,195,91.47,107,25,170
+HMK-024,Hearth Santoku Knife V2,Home & Kitchen,52,36.62,97,25,170
+HMK-025,Modern Santoku Knife V2,Home & Kitchen,33,19.2,101,25,170
+HMK-026,Pure Santoku Knife V2,Home & Kitchen,195,138.16,317,25,170
+HMK-027,Chef Santoku Knife V2,Home & Kitchen,229,141.95,331,25,170
+HMK-028,Lumina Santoku Knife V2,Home & Kitchen,202,131.36,322,25,170
+HMK-029,Artisan Glass Carafe V3,Home & Kitchen,184,113.37,260,25,170
+HMK-030,Barista Glass Carafe V3,Home & Kitchen,88,54.62,0,25,170
+HMK-031,Hearth Glass Carafe V3,Home & Kitchen,162,89.18,11,25,170
+HMK-032,Modern Glass Carafe V3,Home & Kitchen,200,106.95,21,25,170
+HMK-033,Pure Glass Carafe V3,Home & Kitchen,135,90.65,100,25,170
+HMK-034,Chef Glass Carafe V3,Home & Kitchen,81,53.53,67,25,170
+HMK-035,Lumina Glass Carafe V3,Home & Kitchen,170,121.01,106,25,170
+FIT-001,Insulated Trail Flask 32oz,Fitness & Gear,38,14,195,30,180
+FIT-002,GripPro Eco Yoga Mat,Fitness & Gear,78,35,230,25,165
+FIT-003,Aero Foam Roller,Fitness & Gear,232,158.38,71,25,170
+FIT-004,Summit Foam Roller,Fitness & Gear,103,73.18,100,25,170
+FIT-005,Prime Foam Roller,Fitness & Gear,124,63.09,80,25,170
+FIT-006,Recovery Foam Roller,Fitness & Gear,195,121.41,221,25,170
+FIT-007,Active Foam Roller,Fitness & Gear,68,35.96,263,25,170
+FIT-008,Enduro Resistance Kit,Fitness & Gear,102,71.76,299,25,170
+FIT-009,Flex Resistance Kit,Fitness & Gear,208,107.1,327,25,170
+FIT-010,Aero Resistance Kit,Fitness & Gear,140,100.17,0,25,170
+FIT-011,Summit Resistance Kit,Fitness & Gear,97,44.04,11,25,170
+FIT-012,Prime Resistance Kit,Fitness & Gear,164,118.06,17,25,170
+FIT-013,Recovery Resistance Kit,Fitness & Gear,216,83.82,104,25,170
+FIT-014,Active Resistance Kit,Fitness & Gear,176,114.93,113,25,170
+FIT-015,Enduro Jump Rope V2,Fitness & Gear,215,150.95,70,25,170
+FIT-016,Flex Jump Rope V2,Fitness & Gear,213,82.84,331,25,170
+FIT-017,Aero Jump Rope V2,Fitness & Gear,65,42.78,264,25,170
+FIT-018,Summit Jump Rope V2,Fitness & Gear,190,73.8,301,25,170
+FIT-019,Prime Jump Rope V2,Fitness & Gear,129,81,318,25,170
+FIT-020,Recovery Jump Rope V2,Fitness & Gear,86,38.68,0,25,170
+FIT-021,Active Jump Rope V2,Fitness & Gear,185,125.65,13,25,170
+FIT-022,Enduro Daypack 24L V2,Fitness & Gear,147,84.86,13,25,170
+FIT-023,Flex Daypack 24L V2,Fitness & Gear,230,132.28,117,25,170
+FIT-024,Aero Daypack 24L V2,Fitness & Gear,212,137.64,135,25,170
+FIT-025,Summit Daypack 24L V2,Fitness & Gear,51,19.92,107,25,170
+FIT-026,Prime Daypack 24L V2,Fitness & Gear,47,30.43,210,25,170
+FIT-027,Recovery Daypack 24L V2,Fitness & Gear,196,132.07,261,25,170
+FIT-028,Active Daypack 24L V2,Fitness & Gear,44,21.89,299,25,170
+FIT-029,Enduro Gym Duffel V3,Fitness & Gear,97,52.93,270,25,170
+FIT-030,Flex Gym Duffel V3,Fitness & Gear,44,27.18,0,25,170
+FIT-031,Aero Gym Duffel V3,Fitness & Gear,39,21.79,21,25,170
+FIT-032,Summit Gym Duffel V3,Fitness & Gear,229,90.51,9,25,170
+FIT-033,Prime Gym Duffel V3,Fitness & Gear,53,32.9,91,25,170
+FIT-034,Recovery Gym Duffel V3,Fitness & Gear,227,140.36,77,25,170
+FIT-035,Active Gym Duffel V3,Fitness & Gear,175,67.75,66,25,170

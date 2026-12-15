@@ -23,6 +23,7 @@ import { requireAuth, type AuthRequest } from './src/middleware/auth.ts';
 import {
   classifyStockStatus,
   generatePromotionRecommendations,
+  getActiveDatasetMeta,
   getSettingsMap,
   initializeDemoWorkspaceIfEmpty,
   revalidateAndUpdateRecommendationDiscount,
@@ -30,9 +31,16 @@ import {
   runCustomerSegmentationML,
   runDemandForecastForProduct,
   runProductAffinityML,
+  switchBuiltinDataset,
   updateSettingsMap,
 } from './src/services/retailService.ts';
-import { seedSyntheticDataset } from './src/services/seedService.ts';
+import { type BuiltinDatasetId } from './src/services/realDatasetPresets.ts';
+import {
+  finalizeKaggleImportAndRunML,
+  importKaggleBatch,
+  resetWorkspaceForKaggleImport,
+  type KaggleNormalizedRow,
+} from './src/services/kaggleImportService.ts';
 
 dotenv.config();
 
@@ -1433,7 +1441,10 @@ app.get('/api/analytics/overview', requireAuth, async (req, res) => {
   try {
     const categoryFilter = String(req.query.category ?? '').trim();
     const daysFilter = Number(req.query.days ?? 90);
-    const sinceDate = new Date();
+    const [maxTx] = await db
+      .select({ maxDate: sql<Date>`coalesce(max(${transactions.transactionDate}), now())` })
+      .from(transactions);
+    const sinceDate = maxTx?.maxDate ? new Date(maxTx.maxDate) : new Date();
     sinceDate.setUTCDate(sinceDate.getUTCDate() - (Number.isFinite(daysFilter) ? daysFilter : 90));
 
     const rows = await db
@@ -1819,17 +1830,94 @@ app.post('/api/data/upload', requireAuth, async (req, res) => {
   }
 });
 
+app.get('/api/data/datasets', requireAuth, async (_req, res) => {
+  try {
+    const meta = await getActiveDatasetMeta();
+    res.json(meta);
+  } catch (error) {
+    console.error('Get datasets meta error:', error);
+    res.status(500).json({ error: 'Unable to load available datasets.' });
+  }
+});
+
+app.post('/api/data/switch-dataset', requireAuth, async (req, res) => {
+  try {
+    const datasetId = String(req.body?.datasetId ?? '').trim() as BuiltinDatasetId;
+    const allowed: BuiltinDatasetId[] = ['smartretail_demo', 'uci_online_retail', 'kaggle_superstore'];
+    if (!allowed.includes(datasetId)) {
+      res.status(400).json({ error: 'Invalid dataset selected.' });
+      return;
+    }
+    const result = await switchBuiltinDataset(datasetId);
+    res.json({ switched: true, ...result });
+  } catch (error) {
+    console.error('Switch dataset error:', error);
+    res.status(500).json({ error: 'Unable to switch dataset and run ML pipeline.' });
+  }
+});
+
 app.post('/api/data/seed-synthetic', requireAuth, async (_req, res) => {
   try {
-    const seedRes = await seedSyntheticDataset(true);
-    await runCustomerSegmentationML();
-    await runAllProductForecasts(30);
-    await runProductAffinityML();
-    await generatePromotionRecommendations();
-    res.json({ reseeded: true, ...seedRes });
+    const result = await switchBuiltinDataset('smartretail_demo');
+    res.json({ reseeded: true, ...result });
   } catch (error) {
     console.error('Reseed synthetic error:', error);
     res.status(500).json({ error: 'Unable to reseed synthetic dataset.' });
+  }
+});
+
+app.post('/api/data/import-kaggle', requireAuth, async (req, res) => {
+  try {
+    const { resetExisting, rows, defaultStock, defaultMarginFallback } = req.body as {
+      resetExisting?: boolean;
+      rows?: KaggleNormalizedRow[];
+      defaultStock?: number;
+      defaultMarginFallback?: number;
+    };
+
+    if (!Array.isArray(rows) || rows.length === 0) {
+      res.status(400).json({ error: 'Non-empty mapped rows array is required.' });
+      return;
+    }
+
+    if (rows.length > 1000) {
+      res.status(400).json({ error: 'Batch size exceeds limit (max 1,000 rows per request).' });
+      return;
+    }
+
+    const safeStock =
+      defaultStock !== undefined && Number.isFinite(Number(defaultStock))
+        ? Math.min(100000, Math.max(0, Number(defaultStock)))
+        : 120;
+    const safeMargin =
+      defaultMarginFallback !== undefined && Number.isFinite(Number(defaultMarginFallback))
+        ? Math.min(90, Math.max(5, Number(defaultMarginFallback)))
+        : 35;
+
+    if (resetExisting === true) {
+      await resetWorkspaceForKaggleImport();
+    }
+
+    const result = await importKaggleBatch(rows, {
+      defaultStock: safeStock,
+      defaultMarginFallback: safeMargin,
+    });
+
+    res.json(result);
+  } catch (error) {
+    console.error('Kaggle batch import error:', error);
+    res.status(500).json({ error: 'Failed to import Kaggle dataset batch.' });
+  }
+});
+
+app.post('/api/data/finalize-kaggle', requireAuth, async (req, res) => {
+  try {
+    const datasetLabel = String(req.body?.datasetLabel ?? 'Custom Kaggle / UCI CSV').trim().slice(0, 80);
+    const summary = await finalizeKaggleImportAndRunML(datasetLabel || 'Custom Kaggle / UCI CSV');
+    res.json(summary);
+  } catch (error) {
+    console.error('Kaggle finalize ML error:', error);
+    res.status(500).json({ error: 'Failed to finalize dataset aggregates and ML training.' });
   }
 });
 

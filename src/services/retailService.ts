@@ -1,4 +1,4 @@
-import { desc, eq, sql } from 'drizzle-orm';
+import { desc, eq, inArray, sql } from 'drizzle-orm';
 import { db } from '../db/index.ts';
 import {
   appSettings,
@@ -24,6 +24,13 @@ import {
 } from '../ml/optimizer.ts';
 import { runRandomForestForecast, type DailySalesPoint } from '../ml/randomForest.ts';
 import { classifyStockStatus, ensureDefaultSettings, seedSyntheticDataset } from './seedService.ts';
+import {
+  BUILTIN_DATASETS,
+  clearAllRetailTables,
+  seedKaggleSuperstoreDataset,
+  seedUciOnlineRetailDataset,
+  type BuiltinDatasetId,
+} from './realDatasetPresets.ts';
 
 function wrapDbError(context: string, err: unknown): Error {
   console.error(`${context}:`, err);
@@ -122,18 +129,29 @@ export async function runCustomerSegmentationML() {
       });
     }
 
+    const idsBySegment = new Map<number, number[]>();
     for (const c of allCustomers) {
       const cIdx = result.assignments.get(c.id) ?? 0;
       const seg = clusterIdToDbSegment.get(cIdx);
       if (seg) {
+        const list = idsBySegment.get(seg.id) ?? [];
+        list.push(c.id);
+        idsBySegment.set(seg.id, list);
+      }
+    }
+
+    for (const [segId, ids] of idsBySegment.entries()) {
+      const segEntry = Array.from(clusterIdToDbSegment.values()).find((s) => s.id === segId);
+      if (!segEntry) continue;
+      for (let i = 0; i < ids.length; i += 250) {
         await db
           .update(customers)
           .set({
-            segmentId: seg.id,
-            segmentName: seg.name,
+            segmentId: segEntry.id,
+            segmentName: segEntry.name,
             updatedAt: new Date(),
           })
-          .where(eq(customers.id, c.id));
+          .where(inArray(customers.id, ids.slice(i, i + 250)));
       }
     }
 
@@ -182,8 +200,11 @@ export async function runDemandForecastForProduct(productId: number, horizonDays
     const dailyHistory: DailySalesPoint[] = [];
 
     if (dates.length > 0) {
-      const start = new Date(`${dates[0]}T00:00:00Z`);
       const end = new Date(`${dates[dates.length - 1]}T00:00:00Z`);
+      const minWindowStart = new Date(end);
+      minWindowStart.setUTCDate(minWindowStart.getUTCDate() - 180);
+      const rawStart = new Date(`${dates[0]}T00:00:00Z`);
+      const start = rawStart > minWindowStart ? rawStart : minWindowStart;
       for (let d = new Date(start); d <= end; d.setUTCDate(d.getUTCDate() + 1)) {
         const iso = d.toISOString().slice(0, 10);
         const rec = dailyMap.get(iso);
@@ -239,12 +260,105 @@ export async function runDemandForecastForProduct(productId: number, horizonDays
 
 export async function runAllProductForecasts(horizonDays = 30) {
   const allProducts = await db.select().from(products);
-  let countProcessed = 0;
-  for (const p of allProducts) {
-    await runDemandForecastForProduct(p.id, horizonDays);
-    countProcessed++;
+  const allItems = await db
+    .select({
+      productId: transactionItems.productId,
+      date: sql<string>`to_char(${transactions.transactionDate}, 'YYYY-MM-DD')`,
+      quantity: transactionItems.quantity,
+      unitPrice: transactionItems.unitPrice,
+      discountPct: transactionItems.discountPct,
+    })
+    .from(transactionItems)
+    .innerJoin(transactions, eq(transactionItems.transactionId, transactions.id));
+
+  const byProduct = new Map<number, Map<string, { units: number; priceSum: number; count: number; promo: number }>>();
+  for (const r of allItems) {
+    let dMap = byProduct.get(r.productId);
+    if (!dMap) {
+      dMap = new Map();
+      byProduct.set(r.productId, dMap);
+    }
+    const cur = dMap.get(r.date) ?? { units: 0, priceSum: 0, count: 0, promo: 0 };
+    cur.units += r.quantity;
+    cur.priceSum += r.unitPrice;
+    cur.count += 1;
+    if (r.discountPct > 0) cur.promo = 1;
+    dMap.set(r.date, cur);
   }
-  return { countProcessed };
+
+  const forecastRows: Array<{
+    productId: number;
+    horizonDays: number;
+    forecastUnits: number;
+    mae: number | null;
+    rmse: number | null;
+    r2Score: number | null;
+    isBaseline: boolean;
+    warningMessage: string | null;
+    seriesJson: string;
+    modelVersion: string;
+  }> = [];
+
+  const productDemandUpdates: Array<{ id: number; demand: number }> = [];
+
+  for (const p of allProducts) {
+    const dailyMap = byProduct.get(p.id) ?? new Map();
+    const dates = Array.from(dailyMap.keys()).sort();
+    const dailyHistory: DailySalesPoint[] = [];
+
+    if (dates.length > 0) {
+      const end = new Date(`${dates[dates.length - 1]}T00:00:00Z`);
+      const minWindowStart = new Date(end);
+      minWindowStart.setUTCDate(minWindowStart.getUTCDate() - 180);
+      const rawStart = new Date(`${dates[0]}T00:00:00Z`);
+      const start = rawStart > minWindowStart ? rawStart : minWindowStart;
+      for (let d = new Date(start); d <= end; d.setUTCDate(d.getUTCDate() + 1)) {
+        const iso = d.toISOString().slice(0, 10);
+        const rec = dailyMap.get(iso);
+        dailyHistory.push({
+          date: iso,
+          unitsSold: rec ? rec.units : 0,
+          sellingPrice: rec && rec.count > 0 ? rec.priceSum / rec.count : p.sellingPrice,
+          promoActive: rec ? rec.promo : 0,
+        });
+      }
+    }
+
+    const output = runRandomForestForecast(dailyHistory, horizonDays, p.sellingPrice, p.id);
+    forecastRows.push({
+      productId: p.id,
+      horizonDays,
+      forecastUnits: output.forecastUnits,
+      mae: output.mae,
+      rmse: output.rmse,
+      r2Score: output.r2Score,
+      isBaseline: output.isBaseline,
+      warningMessage: output.warningMessage,
+      seriesJson: JSON.stringify(output.series),
+      modelVersion: output.isBaseline ? 'BaselineMovingAverage' : 'RandomForestRegressor',
+    });
+
+    const normalized30d = horizonDays === 7 ? Number(((output.forecastUnits / 7) * 30).toFixed(1)) : output.forecastUnits;
+    productDemandUpdates.push({ id: p.id, demand: normalized30d });
+  }
+
+  for (let i = 0; i < productDemandUpdates.length; i += 25) {
+    const chunk = productDemandUpdates.slice(i, i + 25);
+    await Promise.all(
+      chunk.map((item) =>
+        db
+          .update(products)
+          .set({ predictedDemand: item.demand, updatedAt: new Date() })
+          .where(eq(products.id, item.id)),
+      ),
+    );
+  }
+
+  for (let i = 0; i < forecastRows.length; i += 60) {
+    await db.insert(demandForecasts).values(forecastRows.slice(i, i + 60));
+  }
+
+  return { countProcessed: forecastRows.length };
 }
 
 export async function runProductAffinityML() {
@@ -275,7 +389,12 @@ export async function runProductAffinityML() {
       basketMap.set(row.transactionId, existing);
     }
 
-    const rules = runAprioriRules(Array.from(basketMap.values()), productMap, 0.012, 0.18, 30);
+    const baskets = Array.from(basketMap.values());
+    let rules = runAprioriRules(baskets, productMap, 0.012, 0.18, 30);
+    if (rules.length === 0 && baskets.length >= 10) {
+      const adaptiveMinSupport = Math.max(0.002, 3 / baskets.length);
+      rules = runAprioriRules(baskets, productMap, adaptiveMinSupport, 0.12, 30);
+    }
 
     await db.delete(productAssociations);
     if (rules.length > 0) {
@@ -357,7 +476,7 @@ export async function generatePromotionRecommendations() {
     // Keep Approved/Rejected history; replace Pending recommendations cleanly
     await db.delete(campaignRecommendations).where(eq(campaignRecommendations.status, 'Pending'));
 
-    const insertedRecs = [];
+    const pendingRecValues = [];
     for (const p of allProducts) {
       const segInputs: OptimizerSegmentInput[] = allSegments.map((s) => {
         const total = segTotals.get(s.name) || 1;
@@ -392,35 +511,39 @@ export async function generatePromotionRecommendations() {
         constraints,
       );
 
+      pendingRecValues.push({
+        productId: rec.productId,
+        targetSegment: rec.targetSegment,
+        recommendedDiscountPct: rec.recommendedDiscountPct,
+        promotionScore: rec.promotionScore,
+        customerPrefScore: rec.customerPrefScore,
+        demandOppScore: rec.demandOppScore,
+        inventorySuitScore: rec.inventorySuitScore,
+        profitabilityScore: rec.profitabilityScore,
+        availableInventory: rec.availableInventory,
+        predictedDemand: rec.predictedDemand,
+        discountedPrice: rec.discountedPrice,
+        profitPerUnit: rec.profitPerUnit,
+        estimatedPromoDemand: rec.estimatedPromoDemand,
+        expectedRevenue: rec.expectedRevenue,
+        expectedProfit: rec.expectedProfit,
+        requiredInventory: rec.requiredInventory,
+        discountOptionsJson: JSON.stringify(rec.discountOptions),
+        riskIndicatorsJson: JSON.stringify(rec.riskIndicators),
+        reasonsJson: JSON.stringify(rec.reasons),
+        feasible: rec.feasible,
+        constraintMessage: rec.constraintMessage,
+        status: 'Pending',
+      });
+    }
+
+    const insertedRecs = [];
+    for (let i = 0; i < pendingRecValues.length; i += 60) {
       const saved = await db
         .insert(campaignRecommendations)
-        .values({
-          productId: rec.productId,
-          targetSegment: rec.targetSegment,
-          recommendedDiscountPct: rec.recommendedDiscountPct,
-          promotionScore: rec.promotionScore,
-          customerPrefScore: rec.customerPrefScore,
-          demandOppScore: rec.demandOppScore,
-          inventorySuitScore: rec.inventorySuitScore,
-          profitabilityScore: rec.profitabilityScore,
-          availableInventory: rec.availableInventory,
-          predictedDemand: rec.predictedDemand,
-          discountedPrice: rec.discountedPrice,
-          profitPerUnit: rec.profitPerUnit,
-          estimatedPromoDemand: rec.estimatedPromoDemand,
-          expectedRevenue: rec.expectedRevenue,
-          expectedProfit: rec.expectedProfit,
-          requiredInventory: rec.requiredInventory,
-          discountOptionsJson: JSON.stringify(rec.discountOptions),
-          riskIndicatorsJson: JSON.stringify(rec.riskIndicators),
-          reasonsJson: JSON.stringify(rec.reasons),
-          feasible: rec.feasible,
-          constraintMessage: rec.constraintMessage,
-          status: 'Pending',
-        })
+        .values(pendingRecValues.slice(i, i + 60))
         .returning();
-
-      insertedRecs.push(saved[0]);
+      insertedRecs.push(...saved);
     }
 
     return insertedRecs;
@@ -535,6 +658,112 @@ export async function revalidateAndUpdateRecommendationDiscount(recId: number, n
   }
 }
 
+async function seedInitialCampaignsFromTopRecs(startDate = '2026-12-01', endDate = '2026-12-30') {
+  const topRecs = await db
+    .select()
+    .from(campaignRecommendations)
+    .where(eq(campaignRecommendations.feasible, true))
+    .orderBy(desc(campaignRecommendations.promotionScore))
+    .limit(4);
+
+  const statuses = ['Active', 'Approved', 'Pending Approval', 'Completed'];
+  for (let i = 0; i < topRecs.length; i++) {
+    const r = topRecs[i];
+    const prod = await db.select().from(products).where(eq(products.id, r.productId));
+    const st = statuses[i] ?? 'Draft';
+    await db
+      .insert(campaigns)
+      .values({
+        externalId: `CMP-${String(i + 1).padStart(4, '0')}`,
+        name: `${prod[0]?.name ?? 'Retail'} ${r.recommendedDiscountPct}% Promo`,
+        productId: r.productId,
+        recommendationId: r.id,
+        targetSegment: r.targetSegment,
+        discountPct: r.recommendedDiscountPct,
+        startDate,
+        endDate,
+        expectedRevenue: r.expectedRevenue,
+        expectedProfit: r.expectedProfit,
+        actualRevenue:
+          st === 'Completed'
+            ? Number((r.expectedRevenue * 1.04).toFixed(2))
+            : st === 'Active'
+              ? Number((r.expectedRevenue * 0.42).toFixed(2))
+              : 0,
+        actualProfit:
+          st === 'Completed'
+            ? Number((r.expectedProfit * 1.03).toFixed(2))
+            : st === 'Active'
+              ? Number((r.expectedProfit * 0.41).toFixed(2))
+              : 0,
+        status: st,
+        approvedBy: st === 'Active' || st === 'Approved' || st === 'Completed' ? 'Retail Operations Lead' : null,
+      })
+      .onConflictDoNothing({ target: campaigns.externalId });
+  }
+}
+
+export async function getActiveDatasetMeta() {
+  const settings = await getSettingsMap();
+  const activeDatasetId = settings['activeDatasetId'] || 'smartretail_demo';
+  const activeDatasetName =
+    settings['activeDatasetName'] ||
+    BUILTIN_DATASETS.find((d) => d.id === activeDatasetId)?.name ||
+    'SmartRetail Omnichannel';
+
+  return {
+    activeDatasetId,
+    activeDatasetName,
+    datasets: BUILTIN_DATASETS,
+  };
+}
+
+export async function switchBuiltinDataset(datasetId: BuiltinDatasetId) {
+  try {
+    let counts: Record<string, number> = {};
+    let campStart = '2026-12-01';
+    let campEnd = '2026-12-30';
+
+    if (datasetId === 'uci_online_retail') {
+      counts = await seedUciOnlineRetailDataset();
+      campStart = '2011-12-01';
+      campEnd = '2011-12-30';
+    } else if (datasetId === 'kaggle_superstore') {
+      counts = await seedKaggleSuperstoreDataset();
+      campStart = '2017-12-01';
+      campEnd = '2017-12-30';
+    } else {
+      await clearAllRetailTables();
+      const seedRes = await seedSyntheticDataset(true);
+      counts = seedRes.counts;
+    }
+
+    const segRes = await runCustomerSegmentationML();
+    const fcRes = await runAllProductForecasts(30);
+    const affRes = await runProductAffinityML();
+    const recRes = await generatePromotionRecommendations();
+    await seedInitialCampaignsFromTopRecs(campStart, campEnd);
+
+    const meta = BUILTIN_DATASETS.find((d) => d.id === datasetId)!;
+    await updateSettingsMap({
+      activeDatasetId: datasetId,
+      activeDatasetName: meta.name,
+    });
+
+    return {
+      datasetId,
+      datasetName: meta.name,
+      counts,
+      silhouetteScore: segRes.silhouetteScore,
+      forecastsComputed: fcRes.countProcessed,
+      affinityRulesFound: affRes.length,
+      recommendationsGenerated: recRes.length,
+    };
+  } catch (err) {
+    throw wrapDbError('Switch active retail dataset', err);
+  }
+}
+
 export async function initializeDemoWorkspaceIfEmpty() {
   try {
     const prodCount = await db.select({ value: countPlaceholder() }).from(products);
@@ -544,40 +773,11 @@ export async function initializeDemoWorkspaceIfEmpty() {
       await runAllProductForecasts(30);
       await runProductAffinityML();
       await generatePromotionRecommendations();
-
-      // Seed 4 realistic campaigns in various lifecycle statuses for Campaign Management demo
-      const topRecs = await db
-        .select()
-        .from(campaignRecommendations)
-        .where(eq(campaignRecommendations.feasible, true))
-        .orderBy(desc(campaignRecommendations.promotionScore))
-        .limit(4);
-
-      const statuses = ['Active', 'Approved', 'Pending Approval', 'Completed'];
-      for (let i = 0; i < topRecs.length; i++) {
-        const r = topRecs[i];
-        const prod = await db.select().from(products).where(eq(products.id, r.productId));
-        const st = statuses[i] ?? 'Draft';
-        await db
-          .insert(campaigns)
-          .values({
-            externalId: `CMP-${String(i + 1).padStart(4, '0')}`,
-            name: `${prod[0]?.name ?? 'Retail'} ${r.recommendedDiscountPct}% Promo`,
-            productId: r.productId,
-            recommendationId: r.id,
-            targetSegment: r.targetSegment,
-            discountPct: r.recommendedDiscountPct,
-            startDate: '2026-12-01',
-            endDate: '2026-12-30',
-            expectedRevenue: r.expectedRevenue,
-            expectedProfit: r.expectedProfit,
-            actualRevenue: st === 'Completed' ? Number((r.expectedRevenue * 1.04).toFixed(2)) : st === 'Active' ? Number((r.expectedRevenue * 0.42).toFixed(2)) : 0,
-            actualProfit: st === 'Completed' ? Number((r.expectedProfit * 1.03).toFixed(2)) : st === 'Active' ? Number((r.expectedProfit * 0.41).toFixed(2)) : 0,
-            status: st,
-            approvedBy: st === 'Active' || st === 'Approved' || st === 'Completed' ? 'Retail Operations Lead' : null,
-          })
-          .onConflictDoNothing({ target: campaigns.externalId });
-      }
+      await seedInitialCampaignsFromTopRecs('2026-12-01', '2026-12-30');
+      await updateSettingsMap({
+        activeDatasetId: 'smartretail_demo',
+        activeDatasetName: 'SmartRetail Omnichannel',
+      });
     }
   } catch (err) {
     throw wrapDbError('Initialize workspace data', err);

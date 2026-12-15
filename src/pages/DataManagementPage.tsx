@@ -10,6 +10,8 @@ import {
   Upload,
 } from 'lucide-react';
 import { api, extractErrorMessage } from '../services/api.ts';
+import DatasetSwitcherBar from '../components/DatasetSwitcherBar.tsx';
+import KaggleDatasetImporter from '../components/KaggleDatasetImporter.tsx';
 
 type EntityType = 'customers' | 'products' | 'inventory' | 'transactions' | 'promotions';
 
@@ -393,12 +395,11 @@ export default function DataManagementPage() {
         </button>
       </div>
 
-      {/* Clear Synthetic Data Disclosure */}
-      <div className="bg-slate-100 border border-slate-200 rounded-xl p-4 text-xs text-slate-700">
-        <strong>Synthetic Demonstration Dataset Notice:</strong> Initial workspace records (220 customers, 54 products,
-        1,250 transactions, inventory levels, and 12 historical promotions) are clearly labeled synthetic sample data
-        generated for demonstration. Add records below or upload your own CSV files to augment workspace data.
-      </div>
+      {/* Built-in Real Retail Datasets (One-Click Switch) */}
+      <DatasetSwitcherBar variant="full" onSwitched={() => loadLookups()} />
+
+      {/* Custom External Kaggle / UCI CSV Uploader */}
+      <KaggleDatasetImporter onImportComplete={loadLookups} />
 
       {error && (
         <div className="bg-red-50 border border-red-200 text-red-700 text-sm px-4 py-3 rounded-lg">{error}</div>
